@@ -1,0 +1,40 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "targa-lookalike"
+version = "0.1.0"
+description = "Detect look-alike names and domains: Unicode confusables, homoglyphs and mixed scripts (UTS #39)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "LICENSE-UNICODE"]
+authors = [{ name = "Targa" }]
+keywords = ["unicode", "confusables", "homoglyph", "lookalike", "idn", "uts39", "phishing", "spoofing"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Security",
+    "Topic :: Text Processing",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://targa.dev"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/targa_lookalike"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "scripts", "README.md", "LICENSE", "LICENSE-UNICODE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
