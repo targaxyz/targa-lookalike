@@ -1,5 +1,10 @@
 # targa-lookalike
 
+[![PyPI](https://img.shields.io/pypi/v/targa-lookalike)](https://pypi.org/project/targa-lookalike/)
+[![Python](https://img.shields.io/pypi/pyversions/targa-lookalike)](https://pypi.org/project/targa-lookalike/)
+[![Tests](https://github.com/targaxyz/targa-lookalike/actions/workflows/test.yml/badge.svg)](https://github.com/targaxyz/targa-lookalike/actions/workflows/test.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 Detect look-alike names and domains in Python.
 
 A fake admin called "Pаvel" (with a Cyrillic "а") or a link to "telegrarn.org"
