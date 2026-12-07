@@ -153,3 +153,64 @@ def test_skeleton_distance():
     assert tl.skeleton_distance("teelgram", "telegram") == 1  # adjacent swap
     assert tl.skeleton_distance("", "abc") == 3
     assert tl.skeleton_distance("abc", "") == 3
+
+
+# --- impersonates -----------------------------------------------------------
+
+ADMINS = ["binance", "Pavel Durov", "@targa_admin"]
+
+
+def test_impersonates_same_name_is_not_a_match_by_default():
+    assert tl.impersonates("Binance", ADMINS) is None
+    assert tl.impersonates("@binance", ADMINS) is None
+
+
+def test_impersonates_identical_on_request():
+    m = tl.impersonates("pavel durov", ADMINS, identical=True)
+    assert m == tl.Match("Pavel Durov", "identical")
+
+
+def test_impersonates_confusable():
+    assert tl.impersonates("Pаvel Durov", ADMINS).kind == "confusable"  # Cyrillic а
+    assert tl.impersonates("b1nance", ADMINS).kind == "confusable"
+    assert tl.impersonates("binanсe", ADMINS).kind == "confusable"  # Cyrillic с
+
+
+def test_impersonates_separator():
+    assert tl.impersonates("bin_ance", ADMINS).kind == "separator"
+    assert tl.impersonates("b.i.n.a.n.c.e", ADMINS).kind == "separator"
+    assert tl.impersonates("PavelDurov", ADMINS).kind == "separator"
+
+
+def test_impersonates_affix():
+    for name in ("binance_support", "Official Binance", "real_binance_24", "binancesupportteam", "TheBinanceAdmin"):
+        m = tl.impersonates(name, ADMINS)
+        assert m is not None and m.kind == "affix" and m.protected == "binance", name
+    assert tl.impersonates("targa_admin_support", ADMINS).protected == "@targa_admin"
+
+
+def test_impersonates_affix_with_lookalike_letters():
+    assert tl.impersonates("b1nance_supp0rt", ADMINS).kind == "affix"
+    assert tl.impersonates("binаnce-official", ADMINS).kind == "affix"  # Cyrillic а
+
+
+def test_impersonates_typo_is_opt_in():
+    assert tl.impersonates("binnance", ADMINS) is None
+    assert tl.impersonates("binnance", ADMINS, max_distance=1).kind == "typo"
+    assert tl.impersonates("abc", ["abd"], max_distance=1) is None  # too short
+
+
+def test_impersonates_unrelated_names():
+    for name in ("alice", "support", "official", "", "@", "balance", "finance team"):
+        assert tl.impersonates(name, ADMINS) is None, name
+
+
+def test_impersonates_custom_affixes():
+    assert tl.impersonates("binance_vip", ADMINS) is None
+    assert tl.impersonates("binance_vip", ADMINS, affixes=["vip"]).kind == "affix"
+    assert tl.impersonates("binance_support", ADMINS, affixes=["vip"]) is None
+
+
+def test_impersonates_exact_match_wins_over_typo():
+    m = tl.impersonates("binance_support", ["binanse", "binance"], max_distance=1)
+    assert m == tl.Match("binance", "affix")

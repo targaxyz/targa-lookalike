@@ -1,0 +1,14 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "targa-lookalike",
+  "description": "Detect fake admins, copycat usernames, homoglyph names and look-alike domains in Python (Unicode UTS #39 confusables, zero dependencies).",
+  "folders": [],
+  "excludeFolders": ["src/targa_lookalike/data", "tests", "scripts"],
+  "rules": [
+    "Import as `import targa_lookalike as tl`.",
+    "Use tl.impersonates(name, protected_names) to check a username or display name against admins or brands; compare account ids first so real admins do not match themselves.",
+    "Pass identical=True only for display names of an account already known to be different.",
+    "tl.is_lookalike_domain takes bare host names, not URLs.",
+    "tl.is_confusable returns True for identical strings; check a != b when looking for imitations."
+  ]
+}

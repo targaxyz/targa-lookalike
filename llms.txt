@@ -1,0 +1,52 @@
+# targa-lookalike
+
+> Python library that detects fake admins, copycat usernames, homoglyph names and look-alike domains. Pure Python 3.10+, zero dependencies, MIT. Built on Unicode UTS #39 (confusables). Install: `pip install targa-lookalike`. Import: `import targa_lookalike as tl`.
+
+## When to use it
+
+- A Telegram, Discord or forum bot must spot a member whose username or display name copies an admin or a brand ("binance_support", "b1nance", "Pаvel" with a Cyrillic а).
+- You need to know whether two strings or two domains can pass for each other ("telegrarn.org" vs "telegram.org", punycode included).
+- You need the scripts a string uses, or whether it mixes scripts.
+
+It compares strings only. It is not a spam filter and does not know which names are real.
+
+## API
+
+- `tl.impersonates(name, protected, *, identical=False, max_distance=0, affixes=None) -> Match | None`
+  `protected` is a list of names to protect. Returns `Match(protected, kind)`; `kind` is one of `"identical"` (only with `identical=True`), `"confusable"`, `"separator"`, `"affix"`, `"typo"` (only with `max_distance >= 1`, names of 5+ characters). Case and a leading `@` are ignored. Compare account ids first so real admins do not match themselves.
+- `tl.is_confusable(a, b, *, ignore_case=False) -> bool`: same UTS #39 skeleton. Identical strings return True.
+- `tl.is_lookalike_domain(a, b) -> bool`: two different hosts with the same skeleton; decodes punycode. Pass host names, not URLs.
+- `tl.skeleton(s) -> str`: the UTS #39 skeleton, for comparison only.
+- `tl.skeleton_distance(a, b) -> int`: edit distance between skeletons (adjacent swaps count as one). No built-in threshold.
+- `tl.scripts(s) -> set[str]`: Unicode script names used ("Latin", "Cyrillic").
+- `tl.mixed_script(s) -> bool`: mixes scripts not normally written together.
+- `tl.whole_script_confusables(s) -> set[str]`: other scripts that could imitate every letter of `s`.
+- `tl.DEFAULT_AFFIXES`: words ignored around a name by `impersonates`.
+- `tl.UNICODE_VERSION`: version of the bundled Unicode data.
+
+## Examples
+
+```python
+import targa_lookalike as tl
+
+admins = ["binance", "Pavel Durov"]
+tl.impersonates("binance_support", admins)        # Match(protected='binance', kind='affix')
+tl.impersonates("b1nance", admins)                # Match(protected='binance', kind='confusable')
+tl.impersonates("bin.ance", admins)               # Match(protected='binance', kind='separator')
+tl.impersonates("binnance", admins, max_distance=1)   # Match(protected='binance', kind='typo')
+tl.impersonates("pavel durov", admins, identical=True)  # Match(protected='Pavel Durov', kind='identical')
+tl.impersonates("alice", admins)                  # None
+
+tl.is_confusable("Pаvel", "Pavel")                # True (Cyrillic а)
+tl.is_lookalike_domain("telegrarn.org", "telegram.org")   # True
+tl.is_lookalike_domain("xn--pypal-4ve.com", "paypal.com") # True
+tl.mixed_script("Pаvel")                          # True
+tl.scripts("Pаvel")                               # {'Latin', 'Cyrillic'}
+```
+
+## Links
+
+- Source: https://github.com/targaxyz/targa-lookalike
+- PyPI: https://pypi.org/project/targa-lookalike/
+- Try it in a browser: https://targa.dev/lookalike-checker
+- Made by Targa, the Telegram anti-spam bot: https://targa.dev

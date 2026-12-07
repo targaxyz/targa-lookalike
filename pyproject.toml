@@ -4,14 +4,14 @@ build-backend = "hatchling.build"
 
 [project]
 name = "targa-lookalike"
-version = "0.1.0"
-description = "Detect look-alike names and domains: Unicode confusables, homoglyphs and mixed scripts (UTS #39)."
+version = "0.2.0"
+description = "Detect fake admins, copycat usernames and look-alike domains: Unicode confusables, homoglyphs and mixed scripts (UTS #39)."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 license-files = ["LICENSE", "LICENSE-UNICODE"]
 authors = [{ name = "Targa" }]
-keywords = ["unicode", "confusables", "homoglyph", "lookalike", "idn", "uts39", "phishing", "spoofing"]
+keywords = ["unicode", "confusables", "homoglyph", "lookalike", "impersonation", "telegram", "username", "idn", "uts39", "phishing", "spoofing", "anti-spam"]
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
