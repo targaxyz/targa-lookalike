@@ -24,7 +24,9 @@ strings can pass for each other, using the public data and methods of
   names you protect? Catches look-alike letters, added separators, and words
   like "support" or "official" around the name.
 
-Zero runtime dependencies, Python 3.10 and up, fully typed.
+Zero runtime dependencies, Python 3.10 and up, fully typed. For JavaScript and
+TypeScript, the same library with the same answers:
+[targa-lookalike-js](https://github.com/targaxyz/targa-lookalike-js).
 
 ## Install
 
