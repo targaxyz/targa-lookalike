@@ -203,7 +203,10 @@ def is_lookalike_domain(a: str, b: str) -> bool:
 
 def _domain_keys(domain: str) -> set[str]:
     # "I" and "l" are confusable only before lower-casing ("i" is not "l").
-    return {skeleton(_host(domain)), skeleton(_host(domain, fold=False)).casefold()}
+    # The as-written key takes the skeleton again after lower-casing, so an
+    # upper-case letter whose lower-case form has a mapping ("M" -> "m" ->
+    # "rn") still gets it: "TEIEGRAM.ORG" matches "telegram.org".
+    return {skeleton(_host(domain)), skeleton(skeleton(_host(domain, fold=False)).casefold())}
 
 
 def skeleton_distance(a: str, b: str) -> int:

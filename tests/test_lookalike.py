@@ -146,6 +146,11 @@ def test_capital_i_spoof():
     # UTS #39 makes the capital I, not the lower-case i, confusable with l.
     assert tl.is_lookalike_domain("paypaI.com", "paypal.com")
     assert tl.is_lookalike_domain("teIegram.org", "telegram.org")
+    # Upper-case letters elsewhere in the name still get their own mapping.
+    assert tl.is_lookalike_domain("TEIEGRAM.ORG", "telegram.org")
+    assert tl.is_lookalike_domain("teIegraM.org", "telegram.org")
+    assert tl.is_lookalike_domain("telegram.org", "TEIEGRAM.ORG")
+    assert not tl.is_lookalike_domain("TELEGRAM.ORG", "telegram.org")
     assert tl.is_lookalike_domain("PayPaI.com", "paypal.com")
     assert not tl.is_lookalike_domain("PAYPAL.COM", "paypal.com")
 
