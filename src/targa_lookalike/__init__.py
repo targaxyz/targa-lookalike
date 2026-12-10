@@ -28,7 +28,7 @@ __all__ = [
     "DEFAULT_AFFIXES",
 ]
 
-__version__ = "0.2.0"
+__version__ = "0.2.1"
 
 UNICODE_VERSION: str = _data.unicode_version()
 """Unicode version of the vendored data files."""
@@ -166,11 +166,17 @@ def whole_script_confusables(s: str) -> set[str]:
     return (candidates or set()) - own
 
 
-def _host(domain: str) -> str:
-    host = domain.strip().rstrip(".").casefold()
+# Label separators that host parsing (UTS #46) reads as ".".
+_DOTS = str.maketrans("\u3002\uff0e\uff61", "...")
+
+
+def _host(domain: str, fold: bool = True) -> str:
+    host = domain.strip().translate(_DOTS).rstrip(".")
+    if fold:
+        host = host.casefold()
     labels = []
     for label in host.split("."):
-        if label.startswith("xn--"):
+        if label[:4].lower() == "xn--":
             try:
                 label = label[4:].encode("ascii").decode("punycode")
             except (UnicodeError, ValueError):
@@ -182,14 +188,22 @@ def _host(domain: str) -> str:
 def is_lookalike_domain(a: str, b: str) -> bool:
     """True when two different domain names look the same.
 
-    Both hosts are lower-cased, a trailing dot is dropped and punycode labels
-    ("xn--...") are decoded before their skeletons are compared, so
-    "telegrarn.org" matches "telegram.org" and "xn--pypal-4ve.com" matches
-    "paypal.com". The same domain written twice returns False. Pass bare host
-    names, not URLs.
+    A trailing dot is dropped, ideographic and fullwidth dots ("。") read as
+    ".", and punycode labels ("xn--...") are decoded before skeletons are
+    compared, so "telegrarn.org" matches "telegram.org" and
+    "xn--pypal-4ve.com" matches "paypal.com". Each host is compared both
+    lower-cased and as written (its skeleton lower-cased after), so
+    "paypaI.com" with a capital i matches "paypal.com". The same domain
+    written twice, in any case, returns False. Pass bare host names, not URLs.
     """
-    ha, hb = _host(a), _host(b)
-    return ha != hb and skeleton(ha) == skeleton(hb)
+    if _host(a) == _host(b):
+        return False
+    return not _domain_keys(a).isdisjoint(_domain_keys(b))
+
+
+def _domain_keys(domain: str) -> set[str]:
+    # "I" and "l" are confusable only before lower-casing ("i" is not "l").
+    return {skeleton(_host(domain)), skeleton(_host(domain, fold=False)).casefold()}
 
 
 def skeleton_distance(a: str, b: str) -> int:
@@ -259,22 +273,49 @@ def _squash(s: str) -> str:
     return "".join(ch for ch in s if ch.isalnum())
 
 
-def _cores(key: str, affix_keys: tuple[str, ...]) -> set[str]:
-    """``key`` and everything left of it after taking affixes off either end."""
-    seen: set[str] = set()
-    todo = [key]
-    while todo:
-        k = todo.pop()
-        if not k or k in seen:
-            continue
-        seen.add(k)
-        for a in affix_keys:
-            if len(k) > len(a):
-                if k.startswith(a):
-                    todo.append(k[len(a):])
-                if k.endswith(a):
-                    todo.append(k[: -len(a)])
-    return seen
+class _Cores:
+    """``key`` and everything left of it after taking affixes off either end.
+
+    Each such core is ``key[i:j]``, where ``key[:i]`` and ``key[j:]`` are runs
+    of affixes and ``i < j``. Only those positions are kept: listing every core
+    would take time cubic in the length of ``key``.
+    """
+
+    def __init__(self, key: str, affix_keys: tuple[str, ...]) -> None:
+        self.key = key
+        n = len(key)
+        starts, todo = {0}, [0]
+        while todo:
+            i = todo.pop()
+            for a in affix_keys:
+                k = i + len(a)
+                if k < n and k not in starts and key.startswith(a, i):
+                    starts.add(k)
+                    todo.append(k)
+        ends, todo = {n}, [n]
+        while todo:
+            j = todo.pop()
+            for a in affix_keys:
+                k = j - len(a)
+                if k > 0 and k not in ends and key.endswith(a, 0, j):
+                    ends.add(k)
+                    todo.append(k)
+        self.starts = sorted(starts) if n else []
+        self.ends = ends
+
+    def __contains__(self, core: str) -> bool:
+        size = len(core)
+        return any(i + size in self.ends and self.key.startswith(core, i) for i in self.starts)
+
+    def near(self, word: str, max_distance: int) -> bool:
+        """A core 1 to ``max_distance`` edits from ``word``; only cores whose
+        length is within ``max_distance`` of it can be."""
+        size = len(word)
+        for i in self.starts:
+            for j in range(max(i + 1, i + size - max_distance), i + size + max_distance + 1):
+                if j in self.ends and 0 < _osa(self.key[i:j], word) <= max_distance:
+                    return True
+        return False
 
 
 def impersonates(
@@ -319,9 +360,7 @@ def impersonates(
     cand_fold = _fold(cand)
     squashed = _squash(cand)
     cand_sq = _fold(squashed)
-    cores: set[str] = set()
-    for v in (squashed, squashed.strip("0123456789")):
-        cores |= _cores(_fold(v), affix_keys)
+    cores = [_Cores(_fold(v), affix_keys) for v in dict.fromkeys((squashed, squashed.strip("0123456789")))]
     typo: Match | None = None
     for original in protected:
         prot = _plain(original)
@@ -338,9 +377,9 @@ def impersonates(
             continue
         if cand_sq == prot_sq:
             return Match(original, "separator")
-        if prot_sq in cores:
+        if any(prot_sq in c for c in cores):
             return Match(original, "affix")
         if typo is None and max_distance > 0 and len(prot_sq) >= 5:
-            if any(0 < _osa(core, prot_sq) <= max_distance for core in cores):
+            if any(c.near(prot_sq, max_distance) for c in cores):
                 typo = Match(original, "typo")
     return typo

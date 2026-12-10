@@ -54,6 +54,7 @@ tl.scripts("Pаvel")                     # {'Latin', 'Cyrillic'}
 # A look-alike domain: "rn" reads as "m"
 tl.is_lookalike_domain("telegrarn.org", "telegram.org")      # True
 tl.is_lookalike_domain("xn--pypal-4ve.com", "paypal.com")    # True (punycode)
+tl.is_lookalike_domain("paypaI.com", "paypal.com")           # True (capital i)
 tl.is_lookalike_domain("telegram.org", "TELEGRAM.org")       # False, same domain
 
 # A word in one script that can pass for another

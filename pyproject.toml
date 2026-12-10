@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "targa-lookalike"
-version = "0.2.0"
+version = "0.2.1"
 description = "Detect fake admins, copycat usernames and look-alike domains: Unicode confusables, homoglyphs and mixed scripts (UTS #39)."
 readme = "README.md"
 requires-python = ">=3.10"

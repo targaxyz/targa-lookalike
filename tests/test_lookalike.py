@@ -1,4 +1,6 @@
+import random
 import re
+import time
 
 import pytest
 
@@ -140,6 +142,21 @@ def test_same_domain_is_not_a_lookalike():
     assert not tl.is_lookalike_domain("example.com", "example.net")
 
 
+def test_capital_i_spoof():
+    # UTS #39 makes the capital I, not the lower-case i, confusable with l.
+    assert tl.is_lookalike_domain("paypaI.com", "paypal.com")
+    assert tl.is_lookalike_domain("teIegram.org", "telegram.org")
+    assert tl.is_lookalike_domain("PayPaI.com", "paypal.com")
+    assert not tl.is_lookalike_domain("PAYPAL.COM", "paypal.com")
+
+
+def test_ideographic_and_fullwidth_dots():
+    assert tl.is_lookalike_domain("telegrarn\u3002org", "telegram.org")
+    assert tl.is_lookalike_domain("telegrarn\uff0eorg", "telegram.org")
+    assert tl.is_lookalike_domain("xn--pypal-4ve\uff61com", "paypal.com")
+    assert not tl.is_lookalike_domain("telegram\u3002org", "telegram.org")
+
+
 def test_bad_punycode_does_not_raise():
     assert not tl.is_lookalike_domain("xn--!!!.com", "example.com")
 
@@ -214,3 +231,13 @@ def test_impersonates_custom_affixes():
 def test_impersonates_exact_match_wins_over_typo():
     m = tl.impersonates("binance_support", ["binanse", "binance"], max_distance=1)
     assert m == tl.Match("binance", "affix")
+
+
+def test_long_names_stay_fast():
+    rng = random.Random(3)
+    junk = "".join(rng.choice(["the", "bot", "ceo", "mod"]) for _ in range(400))
+    start = time.perf_counter()
+    assert tl.impersonates(junk, ["binance"], max_distance=2) is None
+    assert tl.impersonates(junk + "binance" + junk, ["binance"]) == tl.Match("binance", "affix")
+    assert tl.impersonates(junk + "binanse" + junk, ["binance"], max_distance=1) == tl.Match("binance", "typo")
+    assert time.perf_counter() - start < 1
