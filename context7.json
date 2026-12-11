@@ -1,14 +1,21 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
   "projectTitle": "targa-lookalike",
-  "description": "Detect fake admins, copycat usernames, homoglyph names and look-alike domains in Python (Unicode UTS #39 confusables, zero dependencies).",
+  "description": "Detect fake staff accounts, copycat usernames, homoglyph names and look-alike domains in Python: a protected list with findings and plain-language reasons, Unicode UTS #39 confusables, registrable domains from the Public Suffix List.",
   "folders": [],
-  "excludeFolders": ["src/targa_lookalike/data", "tests", "scripts"],
+  "excludeFolders": [
+    "src/targa_lookalike/data",
+    "tests",
+    "scripts"
+  ],
   "rules": [
     "Import as `import targa_lookalike as tl`.",
-    "Use tl.impersonates(name, protected_names) to check a username or display name against admins or brands; compare account ids first so real admins do not match themselves.",
+    "Build tl.Protected([...names, usernames, brands and domains...]) once and call check_name, check_username or check_domain for each candidate; each returns a targa_finding Finding or None.",
+    "List your real domains (e.g. \"acme.com\") as entries: a protected domain and its subdomains are never findings, while a name entry does not claim any domain.",
+    "Act on Confidence.HIGH automatically; treat LOW as a hint for review. Match on Reason.code, not on the sentence.",
+    "Skip your own staff's accounts by account id, or with Protected.allow([...]), before acting on a finding.",
     "Pass identical=True only for display names of an account already known to be different.",
-    "tl.is_lookalike_domain takes bare host names, not URLs.",
+    "tl.is_lookalike_domain takes bare host names, not URLs; Protected.check_domain takes host names or URLs.",
     "tl.is_confusable returns True for identical strings; check a != b when looking for imitations."
   ]
 }

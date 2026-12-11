@@ -4,37 +4,45 @@ build-backend = "hatchling.build"
 
 [project]
 name = "targa-lookalike"
-version = "0.2.1"
-description = "Detect fake admins, copycat usernames and look-alike domains: Unicode confusables, homoglyphs and mixed scripts (UTS #39)."
+version = "0.3.0"
+description = "Detect fake staff, copycat usernames and look-alike domains: a protected list with findings, Unicode confusables, homoglyphs and mixed scripts (UTS #39), registrable domains from the Public Suffix List."
 readme = "README.md"
 requires-python = ">=3.10"
-license = "MIT"
+license = "MIT AND Unicode-3.0 AND MPL-2.0"
 license-files = ["LICENSE", "LICENSE-UNICODE"]
 authors = [{ name = "Targa" }]
-keywords = ["unicode", "confusables", "homoglyph", "lookalike", "impersonation", "telegram", "username", "idn", "uts39", "phishing", "spoofing", "anti-spam"]
+keywords = ["unicode", "confusables", "homoglyph", "lookalike", "impersonation", "telegram", "username", "idn", "uts39", "phishing", "spoofing", "anti-spam", "trust-safety", "public-suffix-list"]
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
     "Topic :: Security",
     "Topic :: Text Processing",
     "Typing :: Typed",
 ]
-dependencies = []
+dependencies = ["targa-finding>=0.1,<0.2"]
 
 [project.optional-dependencies]
 test = ["pytest>=7"]
 
 [project.urls]
-Homepage = "https://targa.dev"
+Homepage = "https://targa.dev/developers"
+Source = "https://github.com/targaxyz/targa-lookalike-py"
+Issues = "https://github.com/targaxyz/targa-lookalike-py/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/targa_lookalike"]
 
 [tool.hatch.build.targets.sdist]
-include = ["src", "tests", "scripts", "README.md", "LICENSE", "LICENSE-UNICODE"]
+include = ["src", "tests", "scripts", "README.md", "CHANGELOG.md", "LICENSE", "LICENSE-UNICODE"]
+# The Unicode normalization test (2.8 MB) stays in the repository only.
+exclude = ["tests/data"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

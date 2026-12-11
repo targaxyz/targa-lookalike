@@ -1,8 +1,16 @@
-"""Detect look-alike names and domains with public Unicode data.
+"""Detect fake staff accounts, copycat user names and look-alike domains.
 
-Built on Unicode Technical Standard #39 (Unicode Security Mechanisms):
-confusable skeletons, script detection, mixed-script and whole-script
-confusable checks.
+A platform lists the names it protects (its staff and admins, its brand, the
+employers that post on it, its own domains) in a :class:`Protected` list. For
+any display name, user name or domain, :meth:`Protected.check_name`,
+:meth:`Protected.check_username` and :meth:`Protected.check_domain` say which
+entry it copies, how sure the check is, and why, as a
+:class:`targa_finding.Finding`.
+
+Underneath are the building blocks of Unicode Technical Standard #39
+(Unicode Security Mechanisms): confusable skeletons, script detection,
+mixed-script and whole-script confusable checks, a host name comparison and
+the one-call check :func:`impersonates`.
 """
 
 from __future__ import annotations
@@ -12,9 +20,22 @@ from collections.abc import Iterable
 from dataclasses import dataclass
 from functools import lru_cache
 
+from targa_finding import Confidence, Finding, Kind, Reason, Span
+
 from . import _data
+from ._protected import REASON_CODES, Detail, Protected, public_suffix_list_version, registrable_domain
 
 __all__ = [
+    "Protected",
+    "Detail",
+    "REASON_CODES",
+    "registrable_domain",
+    "PUBLIC_SUFFIX_LIST_VERSION",
+    "Finding",
+    "Kind",
+    "Confidence",
+    "Reason",
+    "Span",
     "UNICODE_VERSION",
     "skeleton",
     "is_confusable",
@@ -28,10 +49,18 @@ __all__ = [
     "DEFAULT_AFFIXES",
 ]
 
-__version__ = "0.2.1"
+__version__ = "0.3.0"
 
 UNICODE_VERSION: str = _data.unicode_version()
 """Unicode version of the vendored data files."""
+
+
+def __getattr__(name: str) -> str:
+    # PUBLIC_SUFFIX_LIST_VERSION: the VERSION line of the bundled Public
+    # Suffix List, read when first asked for.
+    if name == "PUBLIC_SUFFIX_LIST_VERSION":
+        return public_suffix_list_version()
+    raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
 
 # Characters in these scripts are shared by many writing systems and never
 # decide which script a string is written in.

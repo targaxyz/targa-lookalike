@@ -1,9 +1,10 @@
 # targa-lookalike
 
-> Python library that detects fake admins, copycat usernames, homoglyph names and look-alike domains. Pure Python 3.10+, zero dependencies, MIT. Built on Unicode UTS #39 (confusables). Install: `pip install targa-lookalike`. Import: `import targa_lookalike as tl`.
+> Python library that detects fake staff accounts, copycat usernames, homoglyph names and look-alike domains against a list of protected names and domains, with findings in the shared Targa shape (targa-finding). Pure Python 3.10+, one dependency (targa-finding), MIT (bundled Unicode data under the Unicode License v3, Public Suffix List under MPL 2.0). Built on Unicode UTS #39 (confusables) and the Public Suffix List. Same answers as the Rust crate targa-lookalike 0.3. Install: `pip install targa-lookalike`. Import: `import targa_lookalike as tl`.
 
 ## When to use it
 
+- A chat app, dating app, job board or marketplace must spot an account or a link that copies its staff, its brand, an employer or its own domain, and explain why to a moderator.
 - A Telegram, Discord or forum bot must spot a member whose username or display name copies an admin or a brand ("binance_support", "b1nance", "Pаvel" with a Cyrillic а).
 - You need to know whether two strings or two domains can pass for each other ("telegrarn.org" vs "telegram.org", punycode included).
 - You need the scripts a string uses, or whether it mixes scripts.
@@ -12,6 +13,11 @@ It compares strings only. It is not a spam filter and does not know which names 
 
 ## API
 
+- `tl.Protected(names, *, max_typo_distance=1, affixes=None, allow=(), identical=False)`: the protected list (display names, usernames, brands and domains in any mix; an entry whose ending is in the Public Suffix List is a domain). Builder methods `.max_typo_distance(n)`, `.affixes(words)`, `.allow(names)`, `.identical(on)` return a copy.
+- `protected.check_name(text)`, `.check_username(text)`, `.check_domain(host_or_url) -> Finding | None`: kind `Kind.LOOKALIKE`, label `name` / `username` / `domain`, value = the protected entry as given, `confidence` (LOW, MEDIUM, HIGH), `reasons` (stable codes in `tl.REASON_CODES`, strongest first, each with one plain sentence naming the characters or words involved). A protected domain and its subdomains are never findings.
+- `protected.name_detail(text)`, `.username_detail`, `.domain_detail -> Detail | None`: the same with `score` 0.0-1.0 for ranking; `detail.to_finding()`, `detail.main_reason()`.
+- `tl.registrable_domain(host_or_url) -> str | None`, `tl.PUBLIC_SUFFIX_LIST_VERSION`.
+- `tl.Finding`, `tl.Kind`, `tl.Confidence`, `tl.Span`, `tl.Reason`: re-exported from targa-finding; `finding.to_dict()` is the JSON of the Rust crate.
 - `tl.impersonates(name, protected, *, identical=False, max_distance=0, affixes=None) -> Match | None`
   `protected` is a list of names to protect. Returns `Match(protected, kind)`; `kind` is one of `"identical"` (only with `identical=True`), `"confusable"`, `"separator"`, `"affix"`, `"typo"` (only with `max_distance >= 1`, names of 5+ characters). Case and a leading `@` are ignored. Compare account ids first so real admins do not match themselves.
 - `tl.is_confusable(a, b, *, ignore_case=False) -> bool`: same UTS #39 skeleton. Identical strings return True.
@@ -28,6 +34,14 @@ It compares strings only. It is not a spam filter and does not know which names 
 
 ```python
 import targa_lookalike as tl
+
+protected = tl.Protected(["Pavel Durov", "binance", "acme.com"])
+protected.check_name("Pаvel Durov").reasons[0].code              # 'confusable_characters' (Cyrillic а), HIGH
+[r.code for r in protected.check_username("b1nance_support").reasons]  # ['digit_substitution', 'added_word']
+protected.check_domain("https://acme-careers.com/apply").reasons[0].code  # 'combined_domain', MEDIUM
+protected.check_domain("acme.com.evil.io").reasons[0].code       # 'brand_in_subdomain', HIGH
+protected.check_name("Pavel Petrov")                             # None
+protected.check_domain("careers.acme.com")                       # None (the real domain)
 
 admins = ["binance", "Pavel Durov"]
 tl.impersonates("binance_support", admins)        # Match(protected='binance', kind='affix')
@@ -51,4 +65,5 @@ tl.scripts("Pаvel")                               # {'Latin', 'Cyrillic'}
 - More open-source tools: https://targa.dev/developers
 - PyPI: https://pypi.org/project/targa-lookalike/
 - Try it in a browser: https://targa.dev/lookalike-checker
-- Made by Targa, the Telegram anti-spam bot: https://targa.dev
+- Rust crate with the same answers: https://github.com/targaxyz/targa-lookalike-rs
+- Built and used by Targa: https://targa.dev
