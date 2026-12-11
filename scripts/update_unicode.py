@@ -6,7 +6,7 @@ Usage:
     python scripts/update_unicode.py 17.0.0     # a specific version
 
 Downloads from unicode.org:
-  - security/<v>/confusables.txt        (UTS #39 confusable prototypes)
+  - <v>/security/confusables.txt        (UTS #39 confusable prototypes)
   - UCD/<v>/ucd/Scripts.txt             (Script property)
   - UCD/<v>/ucd/ScriptExtensions.txt    (Script_Extensions property)
 and derives two small files so the large sources need not be vendored:
@@ -38,7 +38,11 @@ def urls(version: str) -> dict[str, str]:
     if version == "latest":
         sec, ucd = f"{BASE}/security/latest", f"{BASE}/UCD/latest/ucd"
     else:
-        sec, ucd = f"{BASE}/security/{version}", f"{BASE}/{version}/ucd"
+        # From Unicode 17 the security files sit under the version folder;
+        # earlier versions keep them under security/<version>.
+        major = int(version.split(".")[0])
+        sec = f"{BASE}/{version}/security" if major >= 17 else f"{BASE}/security/{version}"
+        ucd = f"{BASE}/{version}/ucd"
     return {
         "confusables.txt": f"{sec}/confusables.txt",
         "Scripts.txt": f"{ucd}/Scripts.txt",
