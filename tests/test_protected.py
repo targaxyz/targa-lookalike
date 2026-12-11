@@ -29,8 +29,8 @@ def test_overview():
     finding = protected.check_username("@b1nance_support")
     assert finding.value == "binance"
     assert finding.has_reason("digit_substitution") and finding.has_reason("added_word")
-    assert protected.check_domain("https://acme-careers.com/apply").reasons[0].code == "combined_domain"
-    assert protected.check_domain("acme.com.evil.io").reasons[0].code == "brand_in_subdomain"
+    assert protected.check_domain("https://acme-careers.net/apply").reasons[0].code == "combined_domain"
+    assert protected.check_domain("acme.com.evil.example").reasons[0].code == "brand_in_subdomain"
     assert protected.check_name("Pavel Petrov") is None
     assert protected.check_domain("careers.acme.com") is None
 
@@ -165,7 +165,7 @@ def test_domains_are_judged_by_registrable_domain():
     assert lst.check_domain("HTTPS://Example.ORG:443/x?y#z") is None
     assert lst.check_domain("mail.example.net") is None
     assert lst.check_domain("acme.co.uk.example.net") is None  # under a protected domain
-    assert summary(lst.check_domain("acme.org.uk")) == ("acme.co.uk", "tld_swap", LOW)
+    assert summary(lst.check_domain("acme.ltd.uk")) == ("acme.co.uk", "tld_swap", LOW)
     assert summary(lst.check_domain("acme.co.uk.example.com")) == ("acme.co.uk", "brand_in_subdomain", HIGH)
     assert summary(lst.check_domain("example-careers.com")) == ("https://www.example.org/about", "combined_domain", MEDIUM)
     assert tl.registrable_domain("a.b.test.ck") == "b.test.ck"
@@ -198,12 +198,12 @@ def test_domain_examples():
     assert check("paypa1.com") == ("digit_substitution", HIGH)
     assert check("paypall.com") == ("typo", LOW)
     assert check("acmejobs.net") == ("combined_domain", MEDIUM)
-    assert check("acme.co") == ("tld_swap", MEDIUM)
+    assert check("acme.cm") == ("tld_swap", MEDIUM)
     assert check("acme.de") == ("tld_swap", LOW)
-    assert check("http://acme.com.evil.io/x") == ("brand_in_subdomain", HIGH)
-    assert check("https://acme.com@evil.io/") == ("brand_in_userinfo", HIGH)
+    assert check("http://acme.com.evil.example/x") == ("brand_in_subdomain", HIGH)
+    assert check("https://acme.com@evil.example/") == ("brand_in_userinfo", HIGH)
     assert check("https://shop.acme.com/cart") is None
-    assert check("macmeyer.com") is None
+    assert check("macmeyer-demo.com") is None
 
 
 def test_internationalized_domains_show_both_forms():
@@ -233,7 +233,7 @@ def test_scores_rank_closer_copies_higher():
     def dscore(domain):
         return lst.domain_detail(domain).score
 
-    assert dscore("acme.co") > dscore("acme-login.com") > dscore("acme-anything.com")
+    assert dscore("acme.cm") > dscore("acme-login.com") > dscore("acme-anything.com")
     assert abs(Protected(["acme.com"]).domain_detail("acme-login.net").score - 0.70) < 1e-6
     assert abs(Protected(["telegram"]).username_detail("te1egram").score - 0.88) < 1e-6
     detail = lst.name_detail("Pаvel Durov Support Team Official 24")
@@ -352,7 +352,7 @@ def test_hostile_input_is_bounded():
         "́" * n, "​" * n, "m​" * (n // 2), "rn" * (n // 2), "b1nance" * (n // 7),
         "binance_" * (n // 8), "." * n, "a." * (n // 2), "-a" * (n // 2), "http://" + "a@" * (n // 2),
         "http://" + "acme.com." * 20 + "/", "https://acme.com/" + "a" * n, "xn--" + "a" * n + ".com",
-        "xn--" + "a" * 100 + "-" + "9" * 100 + ".com", "a." * 120 + "acme.com.evil.io",
+        "xn--" + "a" * 100 + "-" + "9" * 100 + ".com", "a." * 120 + "acme.com.evil.example",
         "1" * 60 + "binance" + "1" * 60, "the" * 20 + "binanse" + "bot" * 20,
     ]  # fmt: skip
     lists = [
@@ -386,7 +386,7 @@ def test_a_long_list(typos):
     assert len(lst) == len(names)
     assert lst.check_username("b1nance_support").value == "binance"
     assert lst.check_username("binanse").value == "binance"
-    assert lst.check_domain("acme-careers.com").value == "acme.com"
+    assert lst.check_domain("acme-careers.net").value == "acme.com"
     assert lst.check_username(names[10]) is None
 
 

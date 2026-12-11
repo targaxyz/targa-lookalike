@@ -38,8 +38,8 @@ import targa_lookalike as tl
 protected = tl.Protected(["Pavel Durov", "binance", "acme.com"])
 protected.check_name("Pаvel Durov").reasons[0].code              # 'confusable_characters' (Cyrillic а), HIGH
 [r.code for r in protected.check_username("b1nance_support").reasons]  # ['digit_substitution', 'added_word']
-protected.check_domain("https://acme-careers.com/apply").reasons[0].code  # 'combined_domain', MEDIUM
-protected.check_domain("acme.com.evil.io").reasons[0].code       # 'brand_in_subdomain', HIGH
+protected.check_domain("https://acme-careers.net/apply").reasons[0].code  # 'combined_domain', MEDIUM
+protected.check_domain("acme.com.evil.example").reasons[0].code       # 'brand_in_subdomain', HIGH
 protected.check_name("Pavel Petrov")                             # None
 protected.check_domain("careers.acme.com")                       # None (the real domain)
 

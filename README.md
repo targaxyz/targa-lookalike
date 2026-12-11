@@ -12,7 +12,7 @@ names it protects: its staff and admins, its brand, the employers that post on
 it, its own domains. For any display name, username or domain, `Protected`
 says which entry it copies, how sure it is, and why, in plain words. A fake
 "Pаvel Durov" (with a Cyrillic "а"), "b1nance_support" or
-"acme-careers.com" reads like the real thing to a person; this library
+"acme-careers.net" reads like the real thing to a person; this library
 catches them and stays quiet on honest namesakes.
 
 Underneath are the building blocks, usable on their own: the public data and
@@ -47,8 +47,8 @@ f.reasons[0].detail    # 'Look-alike characters: Cyrillic а (U+0430) in place o
 f = protected.check_username("@b1nance_support")
 [r.code for r in f.reasons]                            # ['digit_substitution', 'added_word']
 
-protected.check_domain("https://acme-careers.com/apply").reasons[0].code   # 'combined_domain'
-protected.check_domain("acme.com.evil.io").reasons[0].code                 # 'brand_in_subdomain'
+protected.check_domain("https://acme-careers.net/apply").reasons[0].code   # 'combined_domain'
+protected.check_domain("acme.com.evil.example").reasons[0].code                 # 'brand_in_subdomain'
 
 protected.check_name("Pavel Petrov")      # None: somebody else
 protected.check_domain("careers.acme.com")  # None: the real thing
@@ -143,7 +143,7 @@ where honest strings look the same:
 - **Letter pairs.** "rn" for "m" and "vv" for "w" count with confidence only
   for entries of seven letters or more, "cl" for "d" from eight.
 - **A capital "L" is not an "I".** "Lan" does not match "Ian".
-- **Brand inside a longer word.** "macmeyer.com" does not contain "acme".
+- **Brand inside a longer word.** "macmeyer-demo.com" does not contain "acme".
 - **The same name under another ending.** "acme.de" beside "acme.com" is
   `LOW`; `MEDIUM` only when the ending is one edit from a protected one
   (".co", ".cm" for ".com").

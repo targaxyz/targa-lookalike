@@ -4598,7 +4598,7 @@
 ],
 "options": {},
 "mode": "domain",
-"candidate": "macmeyer.com",
+"candidate": "macmeyer-demo.com",
 "expected": null
 },
 {
@@ -5871,7 +5871,7 @@
 ],
 "options": {},
 "mode": "domain",
-"candidate": "huber.de",
+"candidate": "huber-demo.de",
 "expected": null
 },
 {
@@ -6782,11 +6782,11 @@
 },
 {
 "protected": [
-"mariogarcia.com"
+"mariogarcia-demo.com"
 ],
 "options": {},
 "mode": "domain",
-"candidate": "mariagarcia.com",
+"candidate": "mariagarcia-demo.com",
 "expected": {
 "finding": {
 "confidence": "low",
@@ -6798,18 +6798,18 @@
 "detail": "One edit away from the protected domain name: “a” is written in place of “o”."
 }
 ],
-"value": "mariogarcia.com"
+"value": "mariogarcia-demo.com"
 },
-"score": 0.8181817531585693
+"score": 0.8399999737739563
 }
 },
 {
 "protected": [
-"johnsmith.com"
+"johnsmith-demo.com"
 ],
 "options": {},
 "mode": "domain",
-"candidate": "johnsmith.net",
+"candidate": "johnsmith-demo.net",
 "expected": {
 "finding": {
 "confidence": "low",
@@ -6821,18 +6821,18 @@
 "detail": "The same name under a different ending: .net in place of .com."
 }
 ],
-"value": "johnsmith.com"
+"value": "johnsmith-demo.com"
 },
 "score": 0.8500000238418579
 }
 },
 {
 "protected": [
-"smyth.com"
+"smyth-demo.com"
 ],
 "options": {},
 "mode": "domain",
-"candidate": "smith.com",
+"candidate": "smith-demo.com",
 "expected": {
 "finding": {
 "confidence": "low",
@@ -6844,9 +6844,9 @@
 "detail": "One edit away from the protected domain name: “i” is written in place of “y”."
 }
 ],
-"value": "smyth.com"
+"value": "smyth-demo.com"
 },
-"score": 0.7199999690055847
+"score": 0.800000011920929
 }
 },
 {
@@ -13911,7 +13911,7 @@
 ],
 "options": {},
 "mode": "domain",
-"candidate": "paypal.com.evil.io",
+"candidate": "paypal.com.evil.example",
 "expected": {
 "finding": {
 "confidence": "high",
@@ -13920,7 +13920,7 @@
 "reasons": [
 {
 "code": "brand_in_subdomain",
-"detail": "The protected domain paypal.com is used as a subdomain of evil.io."
+"detail": "The protected domain paypal.com is used as a subdomain of evil.example."
 }
 ],
 "value": "paypal.com"
@@ -13980,7 +13980,7 @@
 ],
 "options": {},
 "mode": "domain",
-"candidate": "paypal.evil.io",
+"candidate": "paypal.evil.example",
 "expected": {
 "finding": {
 "confidence": "low",
@@ -13989,7 +13989,7 @@
 "reasons": [
 {
 "code": "brand_in_subdomain",
-"detail": "The protected name “paypal” is used as a subdomain of evil.io."
+"detail": "The protected name “paypal” is used as a subdomain of evil.example."
 }
 ],
 "value": "paypal.com"
@@ -14095,7 +14095,7 @@
 ],
 "options": {},
 "mode": "domain",
-"candidate": "HTTP://PAYPAL.COM.EVIL.IO:8080/x",
+"candidate": "HTTP://PAYPAL.COM.EVIL.EXAMPLE:8080/x",
 "expected": {
 "finding": {
 "confidence": "high",
@@ -14104,7 +14104,7 @@
 "reasons": [
 {
 "code": "brand_in_subdomain",
-"detail": "The protected domain paypal.com is used as a subdomain of evil.io."
+"detail": "The protected domain paypal.com is used as a subdomain of evil.example."
 }
 ],
 "value": "paypal.com"
@@ -15044,7 +15044,7 @@
 ],
 "options": {},
 "mode": "domain",
-"candidate": "acme-careers.com",
+"candidate": "acme-careers.net",
 "expected": {
 "finding": {
 "confidence": "medium",
@@ -15113,7 +15113,7 @@
 ],
 "options": {},
 "mode": "domain",
-"candidate": "acme.co",
+"candidate": "acme.cm",
 "expected": {
 "finding": {
 "confidence": "medium",
@@ -15122,7 +15122,7 @@
 "reasons": [
 {
 "code": "tld_swap",
-"detail": "The same name under a different ending: .co in place of .com."
+"detail": "The same name under a different ending: .cm in place of .com."
 }
 ],
 "value": "acme.com"
@@ -15136,7 +15136,7 @@
 ],
 "options": {},
 "mode": "domain",
-"candidate": "acme.com.evil.io",
+"candidate": "acme.com.evil.example",
 "expected": {
 "finding": {
 "confidence": "high",
@@ -15145,7 +15145,7 @@
 "reasons": [
 {
 "code": "brand_in_subdomain",
-"detail": "The protected domain acme.com is used as a subdomain of evil.io."
+"detail": "The protected domain acme.com is used as a subdomain of evil.example."
 }
 ],
 "value": "acme.com"
@@ -15182,7 +15182,7 @@
 ],
 "options": {},
 "mode": "domain",
-"candidate": "acme-hr.com",
+"candidate": "acme-hr.net",
 "expected": {
 "finding": {
 "confidence": "medium",
@@ -15343,7 +15343,7 @@
 ],
 "options": {},
 "mode": "domain",
-"candidate": "acm3.com",
+"candidate": "acm3.info",
 "expected": {
 "finding": {
 "confidence": "high",
@@ -15353,11 +15353,15 @@
 {
 "code": "digit_substitution",
 "detail": "Digits in place of letters: digit 3 in place of Latin e."
+},
+{
+"code": "tld_swap",
+"detail": "The same name under a different ending: .info in place of .com."
 }
 ],
 "value": "acme.com"
 },
-"score": 0.8799999952316284
+"score": 0.7480000257492065
 }
 },
 {
@@ -15428,7 +15432,7 @@
 ],
 "options": {},
 "mode": "domain",
-"candidate": "ac-me.com",
+"candidate": "a-cme.com",
 "expected": {
 "finding": {
 "confidence": "medium",
@@ -17381,7 +17385,7 @@
 ],
 "options": {},
 "mode": "domain",
-"candidate": "paypal.com.evil.io.",
+"candidate": "paypal.com.evil.example.",
 "expected": {
 "finding": {
 "confidence": "high",
@@ -17390,7 +17394,7 @@
 "reasons": [
 {
 "code": "brand_in_subdomain",
-"detail": "The protected domain paypal.com is used as a subdomain of evil.io."
+"detail": "The protected domain paypal.com is used as a subdomain of evil.example."
 }
 ],
 "value": "paypal.com"
@@ -17404,7 +17408,7 @@
 ],
 "options": {},
 "mode": "domain",
-"candidate": "PayPal.Com.Evil.Io",
+"candidate": "PayPal.Com.Evil.Example",
 "expected": {
 "finding": {
 "confidence": "high",
@@ -17413,7 +17417,7 @@
 "reasons": [
 {
 "code": "brand_in_subdomain",
-"detail": "The protected domain paypal.com is used as a subdomain of evil.io."
+"detail": "The protected domain paypal.com is used as a subdomain of evil.example."
 }
 ],
 "value": "paypal.com"
@@ -17551,7 +17555,7 @@
 ],
 "options": {},
 "mode": "domain",
-"candidate": "paypa1.com.evil.io",
+"candidate": "paypa1.com.evil.example",
 "expected": {
 "finding": {
 "confidence": "high",
@@ -17560,7 +17564,7 @@
 "reasons": [
 {
 "code": "brand_in_subdomain",
-"detail": "The protected name “paypal” is used as a subdomain of evil.io."
+"detail": "The protected name “paypal” is used as a subdomain of evil.example."
 },
 {
 "code": "digit_substitution",
@@ -17578,7 +17582,7 @@
 ],
 "options": {},
 "mode": "domain",
-"candidate": "https://paypal.com@evil.io/login",
+"candidate": "https://paypal.com@evil.example/login",
 "expected": {
 "finding": {
 "confidence": "high",
@@ -17587,7 +17591,7 @@
 "reasons": [
 {
 "code": "brand_in_userinfo",
-"detail": "The protected domain paypal.com is written before the “@” of a link that goes to evil.io."
+"detail": "The protected domain paypal.com is written before the “@” of a link that goes to evil.example."
 }
 ],
 "value": "paypal.com"
@@ -17601,7 +17605,7 @@
 ],
 "options": {},
 "mode": "domain",
-"candidate": "paypal。com。evil。io",
+"candidate": "paypal。com。evil。example",
 "expected": {
 "finding": {
 "confidence": "high",
@@ -17610,7 +17614,7 @@
 "reasons": [
 {
 "code": "brand_in_subdomain",
-"detail": "The protected domain paypal.com is used as a subdomain of evil.io."
+"detail": "The protected domain paypal.com is used as a subdomain of evil.example."
 }
 ],
 "value": "paypal.com"
@@ -17697,7 +17701,7 @@
 ],
 "options": {},
 "mode": "domain",
-"candidate": "google.com.hk.evil.net",
+"candidate": "google.com.hk.evil.example",
 "expected": {
 "finding": {
 "confidence": "high",
@@ -17706,7 +17710,7 @@
 "reasons": [
 {
 "code": "brand_in_subdomain",
-"detail": "The protected domain google.com is used as a subdomain of evil.net."
+"detail": "The protected domain google.com is used as a subdomain of evil.example."
 }
 ],
 "value": "google.com"
@@ -21856,7 +21860,7 @@
 ],
 "options": {},
 "mode": "domain",
-"candidate": "acme.co",
+"candidate": "acme.cm",
 "expected": {
 "finding": {
 "confidence": "medium",
@@ -21865,7 +21869,7 @@
 "reasons": [
 {
 "code": "tld_swap",
-"detail": "The same name under a different ending: .co in place of .com."
+"detail": "The same name under a different ending: .cm in place of .com."
 }
 ],
 "value": "acme.com"
@@ -21884,7 +21888,7 @@
 "max_typo_distance": 0
 },
 "mode": "domain",
-"candidate": "acme.co",
+"candidate": "acme.cm",
 "expected": {
 "finding": {
 "confidence": "medium",
@@ -21893,7 +21897,7 @@
 "reasons": [
 {
 "code": "tld_swap",
-"detail": "The same name under a different ending: .co in place of .com."
+"detail": "The same name under a different ending: .cm in place of .com."
 }
 ],
 "value": "acme.com"
@@ -21960,7 +21964,7 @@
 ],
 "options": {},
 "mode": "domain",
-"candidate": "http://acme.com.evil.io/x",
+"candidate": "http://acme.com.evil.example/x",
 "expected": {
 "finding": {
 "confidence": "high",
@@ -21969,7 +21973,7 @@
 "reasons": [
 {
 "code": "brand_in_subdomain",
-"detail": "The protected domain acme.com is used as a subdomain of evil.io."
+"detail": "The protected domain acme.com is used as a subdomain of evil.example."
 }
 ],
 "value": "acme.com"
@@ -21988,7 +21992,7 @@
 "max_typo_distance": 0
 },
 "mode": "domain",
-"candidate": "http://acme.com.evil.io/x",
+"candidate": "http://acme.com.evil.example/x",
 "expected": {
 "finding": {
 "confidence": "high",
@@ -21997,7 +22001,7 @@
 "reasons": [
 {
 "code": "brand_in_subdomain",
-"detail": "The protected domain acme.com is used as a subdomain of evil.io."
+"detail": "The protected domain acme.com is used as a subdomain of evil.example."
 }
 ],
 "value": "acme.com"
@@ -22012,7 +22016,7 @@
 ],
 "options": {},
 "mode": "domain",
-"candidate": "https://acme.com@evil.io/",
+"candidate": "https://acme.com@evil.example/",
 "expected": {
 "finding": {
 "confidence": "high",
@@ -22021,7 +22025,7 @@
 "reasons": [
 {
 "code": "brand_in_userinfo",
-"detail": "The protected domain acme.com is written before the “@” of a link that goes to evil.io."
+"detail": "The protected domain acme.com is written before the “@” of a link that goes to evil.example."
 }
 ],
 "value": "acme.com"
@@ -22040,7 +22044,7 @@
 "max_typo_distance": 0
 },
 "mode": "domain",
-"candidate": "https://acme.com@evil.io/",
+"candidate": "https://acme.com@evil.example/",
 "expected": {
 "finding": {
 "confidence": "high",
@@ -22049,7 +22053,7 @@
 "reasons": [
 {
 "code": "brand_in_userinfo",
-"detail": "The protected domain acme.com is written before the “@” of a link that goes to evil.io."
+"detail": "The protected domain acme.com is written before the “@” of a link that goes to evil.example."
 }
 ],
 "value": "acme.com"
@@ -22088,7 +22092,7 @@
 ],
 "options": {},
 "mode": "domain",
-"candidate": "macmeyer.com",
+"candidate": "macmeyer-demo.com",
 "expected": null
 },
 {
@@ -22102,7 +22106,7 @@
 "max_typo_distance": 0
 },
 "mode": "domain",
-"candidate": "macmeyer.com",
+"candidate": "macmeyer-demo.com",
 "expected": null
 },
 {
@@ -22268,7 +22272,7 @@
 ],
 "options": {},
 "mode": "domain",
-"candidate": "https://acme-careers.com/apply",
+"candidate": "https://acme-careers.net/apply",
 "expected": {
 "finding": {
 "confidence": "medium",
@@ -22296,7 +22300,7 @@
 "max_typo_distance": 0
 },
 "mode": "domain",
-"candidate": "https://acme-careers.com/apply",
+"candidate": "https://acme-careers.net/apply",
 "expected": {
 "finding": {
 "confidence": "medium",
@@ -22320,7 +22324,7 @@
 ],
 "options": {},
 "mode": "domain",
-"candidate": "acme.com.evil.io",
+"candidate": "acme.com.evil.example",
 "expected": {
 "finding": {
 "confidence": "high",
@@ -22329,7 +22333,7 @@
 "reasons": [
 {
 "code": "brand_in_subdomain",
-"detail": "The protected domain acme.com is used as a subdomain of evil.io."
+"detail": "The protected domain acme.com is used as a subdomain of evil.example."
 }
 ],
 "value": "acme.com"
@@ -22348,7 +22352,7 @@
 "max_typo_distance": 0
 },
 "mode": "domain",
-"candidate": "acme.com.evil.io",
+"candidate": "acme.com.evil.example",
 "expected": {
 "finding": {
 "confidence": "high",
@@ -22357,7 +22361,7 @@
 "reasons": [
 {
 "code": "brand_in_subdomain",
-"detail": "The protected domain acme.com is used as a subdomain of evil.io."
+"detail": "The protected domain acme.com is used as a subdomain of evil.example."
 }
 ],
 "value": "acme.com"
@@ -22733,7 +22737,7 @@
 ],
 "options": {},
 "mode": "domain",
-"candidate": "acme.org.uk",
+"candidate": "acme.ltd.uk",
 "expected": {
 "finding": {
 "confidence": "low",
@@ -22742,7 +22746,7 @@
 "reasons": [
 {
 "code": "tld_swap",
-"detail": "The same name under a different ending: .org.uk in place of .co.uk."
+"detail": "The same name under a different ending: .ltd.uk in place of .co.uk."
 }
 ],
 "value": "acme.co.uk"
@@ -22760,6 +22764,31 @@
 "mode": "domain",
 "candidate": "acme.co.uk.example.net",
 "expected": null
+},
+{
+"protected": [
+"acme.co.uk",
+"https://www.example.org/about",
+"hr@example.net"
+],
+"options": {},
+"mode": "domain",
+"candidate": "acme.co.uk.example.com",
+"expected": {
+"finding": {
+"confidence": "high",
+"kind": "lookalike",
+"label": "domain",
+"reasons": [
+{
+"code": "brand_in_subdomain",
+"detail": "The protected domain acme.co.uk is used as a subdomain of example.com."
+}
+],
+"value": "acme.co.uk"
+},
+"score": 0.800000011920929
+}
 },
 {
 "protected": [
@@ -59639,8 +59668,8 @@
 },
 {
 "mode": "registrable",
-"candidate": "https://user:pass@example.com@evil.io/login",
-"expected": "evil.io"
+"candidate": "https://user:pass@example.com@evil.example/login",
+"expected": "evil.example"
 },
 {
 "mode": "registrable",
@@ -59659,7 +59688,7 @@
 },
 {
 "mode": "registrable",
-"candidate": "example.com\\@evil.io",
+"candidate": "example.com\\@evil.example",
 "expected": "example.com"
 },
 {
@@ -59849,78 +59878,548 @@
 },
 {
 "mode": "registrable",
+"candidate": "https://t.me/venta_seguidores_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "careers-acme.com",
+"expected": "careers-acme.com"
+},
+{
+"mode": "registrable",
+"candidate": "acme.co.uk",
+"expected": "acme.co.uk"
+},
+{
+"mode": "registrable",
+"candidate": "googIe.com",
+"expected": "googie.com"
+},
+{
+"mode": "registrable",
+"candidate": "bnance.com",
+"expected": "bnance.com"
+},
+{
+"mode": "registrable",
+"candidate": "acme-inc.com",
+"expected": "acme-inc.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/dpavlovdemo",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "bınance.com",
+"expected": "bınance.com"
+},
+{
+"mode": "registrable",
+"candidate": "micosoft.com",
+"expected": "micosoft.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://contragolpes.example.org",
+"expected": "example.org"
+},
+{
+"mode": "registrable",
+"candidate": "recupera-fundos.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "telegra.ph",
+"expected": "telegra.ph"
+},
+{
+"mode": "registrable",
+"candidate": "bit.ly/resgate-premio-demo",
+"expected": "bit.ly"
+},
+{
+"mode": "registrable",
+"candidate": "https://pavel-sec.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://yueran-spa.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://suqing.example.com/portfolio",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "binance​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "g.r.á.t.i.s",
+"expected": "i.s"
+},
+{
+"mode": "registrable",
+"candidate": "brunodemo.embarcado",
+"expected": "brunodemo.embarcado"
+},
+{
+"mode": "registrable",
+"candidate": "https://example.org/redirect?to=acme.com",
+"expected": "example.org"
+},
+{
+"mode": "registrable",
+"candidate": "amaz0n.co.uk",
+"expected": "amaz0n.co.uk"
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/lv-ta-demo/blockchain-course",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "例⼦.中国",
+"expected": "例⼦.中国"
+},
+{
+"mode": "registrable",
+"candidate": "https://recupera-fondos.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "not a domain",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "https://shuafen-pro.example.net",
+"expected": "example.net"
+},
+{
+"mode": "registrable",
+"candidate": "shopify.dev",
+"expected": "shopify.dev"
+},
+{
+"mode": "registrable",
+"candidate": "https://codeforces.com/profile/example",
+"expected": "codeforces.com"
+},
+{
+"mode": "registrable",
+"candidate": "binance-wallet.net",
+"expected": "binance-wallet.net"
+},
+{
+"mode": "registrable",
+"candidate": "acme-plumbing.com",
+"expected": "acme-plumbing.com"
+},
+{
+"mode": "registrable",
+"candidate": "login-acme.com",
+"expected": "login-acme.com"
+},
+{
+"mode": "registrable",
+"candidate": "mailservice-intl.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/artem_signals_pro_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://trabalheconosco.bompreco.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "binance.com",
+"expected": "binance.com"
+},
+{
+"mode": "registrable",
+"candidate": "pаypal.com",
+"expected": "pаypal.com"
+},
+{
+"mode": "registrable",
+"candidate": "huber-demo.de",
+"expected": "huber-demo.de"
+},
+{
+"mode": "registrable",
+"candidate": "https://careers.microsoft.com",
+"expected": "microsoft.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.instagram.com/diegosalazardemo.foto",
+"expected": "instagram.com"
+},
+{
+"mode": "registrable",
+"candidate": "paypad.io",
+"expected": "paypad.io"
+},
+{
+"mode": "registrable",
+"candidate": "https://open.spotify.com/artist/example",
+"expected": "spotify.com"
+},
+{
+"mode": "registrable",
+"candidate": "goggles.com",
+"expected": "goggles.com"
+},
+{
+"mode": "registrable",
+"candidate": "пример.рф",
+"expected": "пример.рф"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.patreon.com/marissabakesdemo",
+"expected": "patreon.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.youtube.com/@marissabakesdemo",
+"expected": "youtube.com"
+},
+{
+"mode": "registrable",
+"candidate": "payal.com",
+"expected": "payal.com"
+},
+{
+"mode": "registrable",
+"candidate": "googlesecurity.net",
+"expected": "googlesecurity.net"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.moralesplanning.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.instagram.com/bialemosdemo.arte",
+"expected": "instagram.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://lebedev-fin.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "nikel.com",
+"expected": "nikel.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://hh.ru/resume/example2",
+"expected": "hh.ru"
+},
+{
+"mode": "registrable",
+"candidate": "к.м.н",
+"expected": "м.н"
+},
+{
+"mode": "registrable",
+"candidate": "telegram.org.claim-bonus.xyz",
+"expected": "claim-bonus.xyz"
+},
+{
+"mode": "registrable",
+"candidate": "t.me/trampo_online_rh_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://usdt-claim.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://vk.com/kolosok_bakery_demo",
+"expected": "vk.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://linktr.ee/valeriosdemo.art",
+"expected": "linktr.ee"
+},
+{
+"mode": "registrable",
+"candidate": "https://hh.ru/resume/example3",
+"expected": "hh.ru"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.avito.ru/spb/velosipedy/example",
+"expected": "avito.ru"
+},
+{
+"mode": "registrable",
+"candidate": "squared.com",
+"expected": "squared.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://vk.com/lavanda_salon_demo",
+"expected": "vk.com"
+},
+{
+"mode": "registrable",
+"candidate": "wa.me/447700900151",
+"expected": "wa.me"
+},
+{
+"mode": "registrable",
+"candidate": "fundsback.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://careers.northwind-health.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "hr-acme.net",
+"expected": "hr-acme.net"
+},
+{
+"mode": "registrable",
+"candidate": "https://kevinhuang.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/nirvana_relax_spa_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/sergey-kim-search-demo",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/dimaplays_chat_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/ignaciomontesdemo",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/venda_seguidores_br_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "news24.com",
+"expected": "news24.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://500px.com.cn/example",
+"expected": "500px.com.cn"
+},
+{
+"mode": "registrable",
+"candidate": "https://kpmg.com/xx/en/home/careers.html",
+"expected": "kpmg.com"
+},
+{
+"mode": "registrable",
+"candidate": "pavel-durov-official.com",
+"expected": "pavel-durov-official.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://acme-careers.net/apply",
+"expected": "acme-careers.net"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.vagaro.com/glowhairstudiodemo",
+"expected": "vagaro.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://carlamota-fisio.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "110.000",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/jthorntondemo",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://soundcloud.com/djmarlowdemo",
+"expected": "soundcloud.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://profi.ru/profile/example",
+"expected": "profi.ru"
+},
+{
+"mode": "registrable",
+"candidate": "https://lotusdayspa.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/anna-sokolova-hr-demo",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/belova_product_photo_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.avito.ru/moskva/mebel/example",
+"expected": "avito.ru"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/katya_travels_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://careers.grupobimbo.com",
+"expected": "grupobimbo.com"
+},
+{
+"mode": "registrable",
+"candidate": "nation.com",
+"expected": "nation.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.xiaohongshu.com/user/profile/example6",
+"expected": "xiaohongshu.com"
+},
+{
+"mode": "registrable",
+"candidate": "google.de",
+"expected": "google.de"
+},
+{
+"mode": "registrable",
+"candidate": "https://pedroseguranca.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "maks.nademo.vahte",
+"expected": "nademo.vahte"
+},
+{
+"mode": "registrable",
+"candidate": "paypal-secure.com",
+"expected": "paypal-secure.com"
+},
+{
+"mode": "registrable",
 "candidate": "转0.01",
 "expected": null
 },
 {
 "mode": "registrable",
-"candidate": "te1egram.org",
-"expected": "te1egram.org"
-},
-{
-"mode": "registrable",
-"candidate": "telegram.org.evil.example",
-"expected": "evil.example"
-},
-{
-"mode": "registrable",
-"candidate": "https://sol-airdrop-claim.example.org",
-"expected": "example.org"
-},
-{
-"mode": "registrable",
-"candidate": "https://github.com/javimolinademo",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://linktr.ee/bialemosdemo.arte",
-"expected": "linktr.ee"
-},
-{
-"mode": "registrable",
-"candidate": "google.secure-check.info",
-"expected": "secure-check.info"
-},
-{
-"mode": "registrable",
-"candidate": "https://hashpower-pool.example.net",
-"expected": "example.net"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.xiaohongshu.com/user/profile/example5",
-"expected": "xiaohongshu.com"
-},
-{
-"mode": "registrable",
-"candidate": "o2.de",
-"expected": "o2.de"
-},
-{
-"mode": "registrable",
-"candidate": "google.com.hk",
-"expected": "google.com.hk"
-},
-{
-"mode": "registrable",
-"candidate": "corner.com",
-"expected": "corner.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.hubspot.com/careers",
-"expected": "hubspot.com"
-},
-{
-"mode": "registrable",
-"candidate": "paypal.evil.io",
-"expected": "evil.io"
-},
-{
-"mode": "registrable",
-"candidate": "t.me/senalesvipfxdemo",
+"candidate": "https://t.me/thiago_sinais_vip_demo",
 "expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.contabsouza.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/criptonavidad_premio_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://omar-secure.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "这些话一听就是骗局：“稳赚不赔”“刷单日结”“转0.1个币返0.2个”“我是海外维和军官，加我WhatsApp”“中奖了先交邮费”。正规机构都不会这样说。社区讲座免费。",
+"expected": "正规机构都不会这样说.社区讲座免费"
+},
+{
+"mode": "registrable",
+"candidate": "https://nova-claim.example",
+"expected": "nova-claim.example"
+},
+{
+"mode": "registrable",
+"candidate": "acme.com.co",
+"expected": "acme.com.co"
+},
+{
+"mode": "registrable",
+"candidate": "slick.com",
+"expected": "slick.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.tiktok.com/@tyler_cooks_demo",
+"expected": "tiktok.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://hh.ru/employer/1740",
+"expected": "hh.ru"
+},
+{
+"mode": "registrable",
+"candidate": "https://user@paypa1.com/",
+"expected": "paypa1.com"
+},
+{
+"mode": "registrable",
+"candidate": "swiftship-logistics.example",
+"expected": "swiftship-logistics.example"
+},
+{
+"mode": "registrable",
+"candidate": "https://nj.lianjia.com",
+"expected": "lianjia.com"
 },
 {
 "mode": "registrable",
@@ -59929,23 +60428,13 @@
 },
 {
 "mode": "registrable",
-"candidate": "expresso-log.example",
-"expected": "expresso-log.example"
+"candidate": "amazing.com",
+"expected": "amazing.com"
 },
 {
 "mode": "registrable",
-"candidate": "https://t.me/oksana_love_tr_demo",
+"candidate": "https://t.me/usdt_razdacha_event_demo",
 "expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "blog.example.net",
-"expected": "example.net"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.instagram.com/lucasandradedemo.foto",
-"expected": "instagram.com"
 },
 {
 "mode": "registrable",
@@ -59954,12 +60443,1377 @@
 },
 {
 "mode": "registrable",
+"candidate": "https://elon-x-giveaway.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "0.05",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "https://wa.me/17865550112",
+"expected": "wa.me"
+},
+{
+"mode": "registrable",
+"candidate": "$19.50/hr",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "https://www.farfetch.com/careers",
+"expected": "farfetch.com"
+},
+{
+"mode": "registrable",
+"candidate": "acmecorp.com",
+"expected": "acmecorp.com"
+},
+{
+"mode": "registrable",
+"candidate": "bbc.co.uk",
+"expected": "bbc.co.uk"
+},
+{
+"mode": "registrable",
+"candidate": "discord.gg",
+"expected": "discord.gg"
+},
+{
+"mode": "registrable",
+"candidate": "https://discord.gg/example",
+"expected": "discord.gg"
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/dmitry-orlov-example",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "accounts-google.com",
+"expected": "accounts-google.com"
+},
+{
+"mode": "registrable",
+"candidate": "targets.com",
+"expected": "targets.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/fernanda-lopes-example",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "wikipedia.org",
+"expected": "wikipedia.org"
+},
+{
+"mode": "registrable",
+"candidate": "https://nadiasocials.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://leokimphoto.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "paypaI.com",
+"expected": "paypai.com"
+},
+{
+"mode": "registrable",
+"candidate": "ample.com",
+"expected": "ample.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://usdt-free-claim.example.net",
+"expected": "example.net"
+},
+{
+"mode": "registrable",
+"candidate": "google.com.ua.verify.cc",
+"expected": "verify.cc"
+},
+{
+"mode": "registrable",
+"candidate": "bike.com",
+"expected": "bike.com"
+},
+{
+"mode": "registrable",
+"candidate": "www.binance.us",
+"expected": "binance.us"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.tiktok.com/@elinavarromusicdemo",
+"expected": "tiktok.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://airdrop-reclamar.example.org",
+"expected": "example.org"
+},
+{
+"mode": "registrable",
+"candidate": "https://kenji.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/avoronin-dev-demo",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "stackoverflow.com",
+"expected": "stackoverflow.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://fingram-ksenia.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "microsoft-verify.net",
+"expected": "microsoft-verify.net"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/tarefas_pagas_hoje_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://daryakim.example.com/portfolio",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://dikidi.net/example",
+"expected": "dikidi.net"
+},
+{
+"mode": "registrable",
+"candidate": "ing.nl",
+"expected": "ing.nl"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.xiaohongshu.com/user/profile/example8",
+"expected": "xiaohongshu.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/maria_profit_club_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.twitch.tv/eltiogamer_tv_demo",
+"expected": "twitch.tv"
+},
+{
+"mode": "registrable",
+"candidate": "http://a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.com",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "https://wa.me/79705550134",
+"expected": "wa.me"
+},
+{
+"mode": "registrable",
+"candidate": "amazon-rainforest.org",
+"expected": "amazon-rainforest.org"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/li-headhunter-demo",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "appel.nl",
+"expected": "appel.nl"
+},
+{
+"mode": "registrable",
+"candidate": "t.me/tiktok_accs_shop_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "dessert.com",
+"expected": "dessert.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://bnb-recompensas.example.org",
+"expected": "example.org"
+},
+{
+"mode": "registrable",
+"candidate": "https://wa.me/447700900123",
+"expected": "wa.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://careers-meli.mercadolibre.com",
+"expected": "mercadolibre.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/followers_shop_cheap_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://usdt-gratis-br.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://twitch.example.com/eltiogamerdemo",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "stack.com",
+"expected": "stack.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://viralboost.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
 "candidate": "https://t.me/cryptosanta_claim_demo",
 "expected": "t.me"
 },
 {
 "mode": "registrable",
-"candidate": "https://recupera-fondos.example.com",
+"candidate": "https://t.me/tareas_pagadas_hoy_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.instagram.com/patinhasdobemdemo",
+"expected": "instagram.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://bit.ly/thiago-vip-demo",
+"expected": "bit.ly"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.gestorialopez.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://space.bilibili.com/example10",
+"expected": "bilibili.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://linktr.ee/mia_xo_private_demo",
+"expected": "linktr.ee"
+},
+{
+"mode": "registrable",
+"candidate": "https://delgadoplanning.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/javimolinademo",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://aguasclaras-spa.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "finance.com",
+"expected": "finance.com"
+},
+{
+"mode": "registrable",
+"candidate": "gοοgle.com",
+"expected": "gοοgle.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://patriciagomes.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://about.gitlab.com/jobs/",
+"expected": "gitlab.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/krylov_antifraud_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://hh.ru/resume/example",
+"expected": "hh.ru"
+},
+{
+"mode": "registrable",
+"candidate": "tinder.com",
+"expected": "tinder.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/garotas_disponiveis_vip_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/tomasaguirredemo",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.instagram.com/ken_sato_photo_demo",
+"expected": "instagram.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://bit.ly/remote-job-300-day-demo",
+"expected": "bit.ly"
+},
+{
+"mode": "registrable",
+"candidate": "diner.com",
+"expected": "diner.com"
+},
+{
+"mode": "registrable",
+"candidate": "acrne.com",
+"expected": "acrne.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://shop.acme.com/cart?id=1",
+"expected": "acme.com"
+},
+{
+"mode": "registrable",
+"candidate": "notpaypal.fun",
+"expected": "notpaypal.fun"
+},
+{
+"mode": "registrable",
+"candidate": "micros0ft.com",
+"expected": "micros0ft.com"
+},
+{
+"mode": "registrable",
+"candidate": "www.paypal.com.account-verify.net",
+"expected": "account-verify.net"
+},
+{
+"mode": "registrable",
+"candidate": "paypal-support.co.uk",
+"expected": "paypal-support.co.uk"
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/roman-audit-demo",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "snapple.com",
+"expected": "snapple.com"
+},
+{
+"mode": "registrable",
+"candidate": "balance.com",
+"expected": "balance.com"
+},
+{
+"mode": "registrable",
+"candidate": "shop.example.de",
+"expected": "example.de"
+},
+{
+"mode": "registrable",
+"candidate": "teIegram.org",
+"expected": "teiegram.org"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.instagram.com/marissabakesdemo",
+"expected": "instagram.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://linktr.ee/coachtasha_fit_demo",
+"expected": "linktr.ee"
+},
+{
+"mode": "registrable",
+"candidate": "https://twitch.example.com/guijogademo",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "b1nance.io",
+"expected": "b1nance.io"
+},
+{
+"mode": "registrable",
+"candidate": "vista.com",
+"expected": "vista.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/avoronindemo",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "t.me/apex_vip_room_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "acmegroup.com",
+"expected": "acmegroup.com"
+},
+{
+"mode": "registrable",
+"candidate": "R$50.000",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "https://www.instagram.com/valeriosdemo.art",
+"expected": "instagram.com"
+},
+{
+"mode": "registrable",
+"candidate": "cuentas-viejas.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://linktr.ee/chloe_cherry_x_demo",
+"expected": "linktr.ee"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.floristeriaazahar.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://scholar.google.com/citations?user=example",
+"expected": "google.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.instagram.com/rosiesbakery_nyc_demo",
+"expected": "instagram.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://agedaccs.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "aged-accs.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "renatademo.emcampo",
+"expected": "renatademo.emcampo"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/company/amazon-web-services",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "apple.news",
+"expected": "apple.news"
+},
+{
+"mode": "registrable",
+"candidate": "$9.99",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "amazonas.com.br",
+"expected": "amazonas.com.br"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/javimolinademo",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://bit.ly/reclama-premio-demo",
+"expected": "bit.ly"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.nmlsconsumeraccess.org",
+"expected": "nmlsconsumeraccess.org"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.youtube.com/@tylercooksdemo",
+"expected": "youtube.com"
+},
+{
+"mode": "registrable",
+"candidate": "micro-soft.com",
+"expected": "micro-soft.com"
+},
+{
+"mode": "registrable",
+"candidate": "finder.com",
+"expected": "finder.com"
+},
+{
+"mode": "registrable",
+"candidate": "acmestudios.com",
+"expected": "acmestudios.com"
+},
+{
+"mode": "registrable",
+"candidate": "асmе.com",
+"expected": "асmе.com"
+},
+{
+"mode": "registrable",
+"candidate": "192.168.1.1",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "$1.99",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "t.me/criptonatal_premio_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "acme-login.net",
+"expected": "acme-login.net"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/tg_h40_sh0p_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://rabota.logist-park.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "例子.中国",
+"expected": "例子.中国"
+},
+{
+"mode": "registrable",
+"candidate": "google.co",
+"expected": "google.co"
+},
+{
+"mode": "registrable",
+"candidate": "amazonn.co.uk",
+"expected": "amazonn.co.uk"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.behance.net/fatimaalsayeddemo",
+"expected": "behance.net"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/kongtou_btc_cn_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/chicas_disponibles_vip_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "acme-login.com",
+"expected": "acme-login.com"
+},
+{
+"mode": "registrable",
+"candidate": "paypal-login.com",
+"expected": "paypal-login.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://linktr.ee/bialemosdemo.arte",
+"expected": "linktr.ee"
+},
+{
+"mode": "registrable",
+"candidate": "https://consulta-beneficio.example.net",
+"expected": "example.net"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/rosiesbakerymenudemo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.xiaohongshu.com/user/profile/example3",
+"expected": "xiaohongshu.com"
+},
+{
+"mode": "registrable",
+"candidate": "orange.fr",
+"expected": "orange.fr"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/marcosribeirodemo",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://fanzha-zhiyuan.example.org",
+"expected": "example.org"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/jordanellisdemo",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "binance-support.com",
+"expected": "binance-support.com"
+},
+{
+"mode": "registrable",
+"candidate": "acmejobs.net",
+"expected": "acmejobs.net"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/apex_vip_room_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.hubspot.com/careers",
+"expected": "hubspot.com"
+},
+{
+"mode": "registrable",
+"candidate": "paypl.com",
+"expected": "paypl.com"
+},
+{
+"mode": "registrable",
+"candidate": "paypal.com-login.io",
+"expected": "com-login.io"
+},
+{
+"mode": "registrable",
+"candidate": "t.me/tarefas_pagas_hoje_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://vk.com/timur_tattoo_ufa_demo",
+"expected": "vk.com"
+},
+{
+"mode": "registrable",
+"candidate": "maple.com",
+"expected": "maple.com"
+},
+{
+"mode": "registrable",
+"candidate": "careers.acme.com",
+"expected": "acme.com"
+},
+{
+"mode": "registrable",
+"candidate": "ftp://files.paypa1.com:21/",
+"expected": "paypa1.com"
+},
+{
+"mode": "registrable",
+"candidate": "paypall.com",
+"expected": "paypall.com"
+},
+{
+"mode": "registrable",
+"candidate": "telegram.com.br",
+"expected": "telegram.com.br"
+},
+{
+"mode": "registrable",
+"candidate": "f.r.e.e",
+"expected": "e.e"
+},
+{
+"mode": "registrable",
+"candidate": "http://[2001:db8::1]/",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "https://jobs.yuanhang-tech.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "t.me/private_girls_room_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.behance.net/danitorresdemo",
+"expected": "behance.net"
+},
+{
+"mode": "registrable",
+"candidate": "modem.com",
+"expected": "modem.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://paulacm.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://aged-accs.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "o2.de",
+"expected": "o2.de"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.xiaohongshu.com/user/profile/example5",
+"expected": "xiaohongshu.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/priya-natarajan-example",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "t.me/cryptosanta_claim_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://vyplaty-grazhdanam.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.douyin.com/user/example",
+"expected": "douyin.com"
+},
+{
+"mode": "registrable",
+"candidate": "airdrop-reclamar.example.org",
+"expected": "example.org"
+},
+{
+"mode": "registrable",
+"candidate": "rnicrosoft-login.com",
+"expected": "rnicrosoft-login.com"
+},
+{
+"mode": "registrable",
+"candidate": "binance-airdrop.com",
+"expected": "binance-airdrop.com"
+},
+{
+"mode": "registrable",
+"candidate": "BÜCHER.de",
+"expected": "bücher.de"
+},
+{
+"mode": "registrable",
+"candidate": "R$5.000",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/paoquentinhocardapiodemo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/linhao-example",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "getacme.io",
+"expected": "getacme.io"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/marcusoneill-recruit-demo",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "apple-tree.org",
+"expected": "apple-tree.org"
+},
+{
+"mode": "registrable",
+"candidate": "t.me/tareas_pagadas_hoy_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://sorteio-elon.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://wa.me/447700900151",
+"expected": "wa.me"
+},
+{
+"mode": "registrable",
+"candidate": "李⼩龙",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "ilovegoogle.org",
+"expected": "ilovegoogle.org"
+},
+{
+"mode": "registrable",
+"candidate": "telegrarn.org",
+"expected": "telegrarn.org"
+},
+{
+"mode": "registrable",
+"candidate": "googIe-login.com",
+"expected": "googie-login.com"
+},
+{
+"mode": "registrable",
+"candidate": "R$2.500",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "pineapple.com",
+"expected": "pineapple.com"
+},
+{
+"mode": "registrable",
+"candidate": "пример-support.рф",
+"expected": "пример-support.рф"
+},
+{
+"mode": "registrable",
+"candidate": "example.net",
+"expected": "example.net"
+},
+{
+"mode": "registrable",
+"candidate": "microsoftt.com",
+"expected": "microsoftt.com"
+},
+{
+"mode": "registrable",
+"candidate": "mariagarcia-demo.com",
+"expected": "mariagarcia-demo.com"
+},
+{
+"mode": "registrable",
+"candidate": "binanceclaim.com",
+"expected": "binanceclaim.com"
+},
+{
+"mode": "registrable",
+"candidate": "bit.ly/thiago-vip-demo",
+"expected": "bit.ly"
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/camiladuartedemo",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://alertaestafas.example.org",
+"expected": "example.org"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/ravikumardemo",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "amazonaws.com",
+"expected": "amazonaws.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://wa.me/447700900188",
+"expected": "wa.me"
+},
+{
+"mode": "registrable",
+"candidate": "irina.docdemo.diary",
+"expected": "docdemo.diary"
+},
+{
+"mode": "registrable",
+"candidate": "https://bit.ly/claim-prize-now-demo",
+"expected": "bit.ly"
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/samadeyemidemo",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/alexchen-eth-demo",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/liming-cfp-demo",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "münchen.de",
+"expected": "münchen.de"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.trancpa.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.zillow.com/profile/brendasellshomesdemo",
+"expected": "zillow.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://eth-double-event.example.org",
+"expected": "example.org"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/andres_senales_vip_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "telegrram.org",
+"expected": "telegrram.org"
+},
+{
+"mode": "registrable",
+"candidate": "amzaon.co.uk",
+"expected": "amzaon.co.uk"
+},
+{
+"mode": "registrable",
+"candidate": "g00gle.com",
+"expected": "g00gle.com"
+},
+{
+"mode": "registrable",
+"candidate": "paypal.github.io",
+"expected": "paypal.github.io"
+},
+{
+"mode": "registrable",
+"candidate": "https://anabelenortiz.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://wa.me/14155550133",
+"expected": "wa.me"
+},
+{
+"mode": "registrable",
+"candidate": "t.me/garotas_disponiveis_vip_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.instagram.com/juniperdrawsdemo",
+"expected": "instagram.com"
+},
+{
+"mode": "registrable",
+"candidate": "microsoft-support.com",
+"expected": "microsoft-support.com"
+},
+{
+"mode": "registrable",
+"candidate": "facebook.de",
+"expected": "facebook.de"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.avito.ru/user/example",
+"expected": "avito.ru"
+},
+{
+"mode": "registrable",
+"candidate": "acme.ltd.uk",
+"expected": "acme.ltd.uk"
+},
+{
+"mode": "registrable",
+"candidate": "https://fundsback.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "д.о.х.о.д",
+"expected": "о.д"
+},
+{
+"mode": "registrable",
+"candidate": "shopify.com",
+"expected": "shopify.com"
+},
+{
+"mode": "registrable",
+"candidate": "telegram.og",
+"expected": "telegram.og"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/tienda_cuentas_tiktok_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://vk.com/alena_cooks_demo",
+"expected": "vk.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/chentxdemo",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "acm3.info",
+"expected": "acm3.info"
+},
+{
+"mode": "registrable",
+"candidate": "paypal.example.net",
+"expected": "example.net"
+},
+{
+"mode": "registrable",
+"candidate": "bitbucket.org",
+"expected": "bitbucket.org"
+},
+{
+"mode": "registrable",
+"candidate": "amazon.org.uk",
+"expected": "amazon.org.uk"
+},
+{
+"mode": "registrable",
+"candidate": "cooking.com",
+"expected": "cooking.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://wa.me/79705550165",
+"expected": "wa.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.instagram.com/yogawithleahdemo",
+"expected": "instagram.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://wa.me/85255502388",
+"expected": "wa.me"
+},
+{
+"mode": "registrable",
+"candidate": "untied.com",
+"expected": "untied.com"
+},
+{
+"mode": "registrable",
+"candidate": "xn--mnchen-3ya.de",
+"expected": "münchen.de"
+},
+{
+"mode": "registrable",
+"candidate": "googleusercontent.com",
+"expected": "googleusercontent.com"
+},
+{
+"mode": "registrable",
+"candidate": "paypalobjects.com",
+"expected": "paypalobjects.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://akk-magazin.example.net",
+"expected": "example.net"
+},
+{
+"mode": "registrable",
+"candidate": "sport1.de",
+"expected": "sport1.de"
+},
+{
+"mode": "registrable",
+"candidate": "https://job.alibaba.com",
+"expected": "alibaba.com"
+},
+{
+"mode": "registrable",
+"candidate": "рауpal.com",
+"expected": "рауpal.com"
+},
+{
+"mode": "registrable",
+"candidate": "PAYPAI.COM",
+"expected": "paypai.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://bit.ly/dan-vip-signals-demo",
+"expected": "bit.ly"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.instagram.com/nathnacozinhademo",
+"expected": "instagram.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/kmorozovdemo",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://klyuch-sochi.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "github.com",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/carolina-ruiz-example",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://example.org/acme.com/login",
+"expected": "example.org"
+},
+{
+"mode": "registrable",
+"candidate": "te1egram.org",
+"expected": "te1egram.org"
+},
+{
+"mode": "registrable",
+"candidate": "https://linktr.ee/personaldudademo",
+"expected": "linktr.ee"
+},
+{
+"mode": "registrable",
+"candidate": "XN--PYPAL-4VE.COM",
+"expected": "pаypal.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://guangying.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "t.me/taskpro_earn_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "djmarlow.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "acme-jobs.co.uk",
+"expected": "acme-jobs.co.uk"
+},
+{
+"mode": "registrable",
+"candidate": "telegram.verify-id.net",
+"expected": "verify-id.net"
+},
+{
+"mode": "registrable",
+"candidate": "orange-county.gov",
+"expected": "orange-county.gov"
+},
+{
+"mode": "registrable",
+"candidate": "notion.com",
+"expected": "notion.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://code4rena.com/@mira_audits_demo",
+"expected": "code4rena.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/dasha_smm_cases_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.twitch.tv/gordaogamerdemo",
+"expected": "twitch.tv"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/e-krylov-demo",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "john.smith",
+"expected": "john.smith"
+},
+{
+"mode": "registrable",
+"candidate": "payapl.com",
+"expected": "payapl.com"
+},
+{
+"mode": "registrable",
+"candidate": "google.secure-check.info",
+"expected": "secure-check.info"
+},
+{
+"mode": "registrable",
+"candidate": "paypal-refund-center.com",
+"expected": "paypal-refund-center.com"
+},
+{
+"mode": "registrable",
+"candidate": "acme123.com",
+"expected": "acme123.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://priya-chem.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://empleos.grupoaltamira.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "acme-anything.com",
+"expected": "acme-anything.com"
+},
+{
+"mode": "registrable",
+"candidate": "notebook.com",
+"expected": "notebook.com"
+},
+{
+"mode": "registrable",
+"candidate": "binder.com",
+"expected": "binder.com"
+},
+{
+"mode": "registrable",
+"candidate": "bucher.de",
+"expected": "bucher.de"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/chen_daidan_vip_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "metaphor.io",
+"expected": "metaphor.io"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.tiktok.com/@bencarter_pt_demo",
+"expected": "tiktok.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://diegoseguridad.example.com",
 "expected": "example.com"
 },
 {
@@ -59974,2633 +61828,8 @@
 },
 {
 "mode": "registrable",
-"candidate": "binancee.com",
-"expected": "binancee.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://acme.com@evil.io/",
-"expected": "evil.io"
-},
-{
-"mode": "registrable",
-"candidate": "https://github.com/mquirogademo",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "hh.ru",
-"expected": "hh.ru"
-},
-{
-"mode": "registrable",
-"candidate": "PayPal.Com.Evil.Io",
-"expected": "evil.io"
-},
-{
-"mode": "registrable",
-"candidate": "...",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "к.м.н",
-"expected": "м.н"
-},
-{
-"mode": "registrable",
-"candidate": "https://weibo.com/u/example",
-"expected": "weibo.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.zillow.com/profile/brendasellshomesdemo",
-"expected": "zillow.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/krylov_antifraud_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://trabalheconosco.bompreco.example.com",
+"candidate": "https://www.fisherinsurance.example.com",
 "expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/company/nubank",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "example.org",
-"expected": "example.org"
-},
-{
-"mode": "registrable",
-"candidate": "teIegram.org",
-"expected": "teiegram.org"
-},
-{
-"mode": "registrable",
-"candidate": "https://eth-x2-event.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.twitch.tv/xiaolong_plays_demo",
-"expected": "twitch.tv"
-},
-{
-"mode": "registrable",
-"candidate": "https://rosastamales.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.instagram.com/profmarcia_alfabetiza_demo",
-"expected": "instagram.com"
-},
-{
-"mode": "registrable",
-"candidate": "yandex-login.ru",
-"expected": "yandex-login.ru"
-},
-{
-"mode": "registrable",
-"candidate": "https://antimoshennik.example.org",
-"expected": "example.org"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.ninabrooks.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://carreiras.ifood.com.br",
-"expected": "ifood.com.br"
-},
-{
-"mode": "registrable",
-"candidate": "https://carreiras.vertice.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "webtelegram.org",
-"expected": "webtelegram.org"
-},
-{
-"mode": "registrable",
-"candidate": "googIe-login.com",
-"expected": "googie-login.com"
-},
-{
-"mode": "registrable",
-"candidate": "tuber.com",
-"expected": "tuber.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/anna_fin_free_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "payal.com",
-"expected": "payal.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.cnmv.es",
-"expected": "cnmv.es"
-},
-{
-"mode": "registrable",
-"candidate": "telegram.com.br",
-"expected": "telegram.com.br"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/k-egorov-demo",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "jobs.acme.careers-portal.io",
-"expected": "careers-portal.io"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/ignaciomontesdemo",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "binance​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "g.r.á.t.i.s",
-"expected": "i.s"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.twitch.tv/dimaplaysdemo",
-"expected": "twitch.tv"
-},
-{
-"mode": "registrable",
-"candidate": "acme-recruiting.com",
-"expected": "acme-recruiting.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/grace-zhou-ta-demo",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/dimitrispapadopoulosdemo",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "https://cuentas-viejas.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "1.000",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "ing.nl",
-"expected": "ing.nl"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.instagram.com/bialemosdemo.arte",
-"expected": "instagram.com"
-},
-{
-"mode": "registrable",
-"candidate": "google.de",
-"expected": "google.de"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/ninabrooksdemo",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "careers-acme.com",
-"expected": "careers-acme.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://github.com/camiladuartedemo",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/gustavopradodemo",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://empleos.grupoaltamira.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://usdt-gratis-br.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/lena-ivanova-ta-demo",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/company/amazon-web-services",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://vk.com/masha_draws_demo",
-"expected": "vk.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://imanibrooks.example.com/portfolio",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "paypal-refund-center.com",
-"expected": "paypal-refund-center.com"
-},
-{
-"mode": "registrable",
-"candidate": "acme-inc.com",
-"expected": "acme-inc.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://github.com/tomasaguirredemo",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "google.co",
-"expected": "google.co"
-},
-{
-"mode": "registrable",
-"candidate": "orange.fr",
-"expected": "orange.fr"
-},
-{
-"mode": "registrable",
-"candidate": "https://delgadoplanning.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/free_usdt_airdrop_cn_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://k-egorov.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "t.me/sinaisviptraderdemo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "gogle.com",
-"expected": "gogle.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/trampo_online_rh_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "acm3.com",
-"expected": "acm3.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://patriciagomes.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "telegrám.org",
-"expected": "telegrám.org"
-},
-{
-"mode": "registrable",
-"candidate": "telegrarn-login.com",
-"expected": "telegrarn-login.com"
-},
-{
-"mode": "registrable",
-"candidate": "$2.000",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "https://prodoctorov.ru/example",
-"expected": "prodoctorov.ru"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.feedingamerica.org",
-"expected": "feedingamerica.org"
-},
-{
-"mode": "registrable",
-"candidate": "https://fanzha-zhiyuan.example.org",
-"expected": "example.org"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.goofish.com/item?id=example",
-"expected": "goofish.com"
-},
-{
-"mode": "registrable",
-"candidate": "pаypal.com",
-"expected": "pаypal.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://agedaccs.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "bit.ly/thiago-vip-demo",
-"expected": "bit.ly"
-},
-{
-"mode": "registrable",
-"candidate": "https://solx-reclamo.example",
-"expected": "solx-reclamo.example"
-},
-{
-"mode": "registrable",
-"candidate": "https://paulacm.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.behance.net/leticiarochademo",
-"expected": "behance.net"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.planejar.org.br",
-"expected": "planejar.org.br"
-},
-{
-"mode": "registrable",
-"candidate": "https://linktr.ee/chloe_cherry_x_demo",
-"expected": "linktr.ee"
-},
-{
-"mode": "registrable",
-"candidate": "https://example.org/redirect?to=acme.com",
-"expected": "example.org"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.xiaohongshu.com/user/profile/example",
-"expected": "xiaohongshu.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://live.example.com/agua",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://akk-magazin.example.net",
-"expected": "example.net"
-},
-{
-"mode": "registrable",
-"candidate": "转0.1个ETH返0.2个，限时翻倍回馈",
-"expected": "1个eth返0.2个，限时翻倍回馈"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/private_girls_room_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "д.о.х.о.д",
-"expected": "о.д"
-},
-{
-"mode": "registrable",
-"candidate": "t.me/fr33_btc_cn_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/fernanda-lopes-example",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "$19.50/hr",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "https://github.com/kenji-builds-example",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "bit.ly/resgate-premio-demo",
-"expected": "bit.ly"
-},
-{
-"mode": "registrable",
-"candidate": "telegrams.org",
-"expected": "telegrams.org"
-},
-{
-"mode": "registrable",
-"candidate": "https://spa-berezka.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://bit.ly/dan-vip-signals-demo",
-"expected": "bit.ly"
-},
-{
-"mode": "registrable",
-"candidate": "ubertas.org",
-"expected": "ubertas.org"
-},
-{
-"mode": "registrable",
-"candidate": "https://jobs.logistics.example.com/reno",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "mailservice-intl.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.tiktok.com/@tyler_cooks_demo",
-"expected": "tiktok.com"
-},
-{
-"mode": "registrable",
-"candidate": "swiftship-logistics.example",
-"expected": "swiftship-logistics.example"
-},
-{
-"mode": "registrable",
-"candidate": "https://yueran-spa.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "empleo-europa.example",
-"expected": "empleo-europa.example"
-},
-{
-"mode": "registrable",
-"candidate": "110.000",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "https://github.com/mirajdemo",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "$2.3M",
-"expected": "$2.3m"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/tareas_pagadas_hoy_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "acmeist.org",
-"expected": "acmeist.org"
-},
-{
-"mode": "registrable",
-"candidate": "https://github.com/mati-correa-example",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "untied.com",
-"expected": "untied.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://github.com/vteixeirademo",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "email.com",
-"expected": "email.com"
-},
-{
-"mode": "registrable",
-"candidate": "telegram.verify-id.net",
-"expected": "verify-id.net"
-},
-{
-"mode": "registrable",
-"candidate": "www.paypal.com.account-verify.net",
-"expected": "account-verify.net"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.xiaohongshu.com/user/profile/example6",
-"expected": "xiaohongshu.com"
-},
-{
-"mode": "registrable",
-"candidate": "modern.com",
-"expected": "modern.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://hh.ru/employer/1740",
-"expected": "hh.ru"
-},
-{
-"mode": "registrable",
-"candidate": "bnance.com",
-"expected": "bnance.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/alena_cooks_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/paoquentinhocardapiodemo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "stripes.com",
-"expected": "stripes.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://sorokina-nalog.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://sorteo-elon.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "李⼩龙",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "telegraph.co.uk",
-"expected": "telegraph.co.uk"
-},
-{
-"mode": "registrable",
-"candidate": "payapl.com",
-"expected": "payapl.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://bit.ly/reclama-premio-demo",
-"expected": "bit.ly"
-},
-{
-"mode": "registrable",
-"candidate": "mediums.io",
-"expected": "mediums.io"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.tiktok.com/@nathnacozinhademo",
-"expected": "tiktok.com"
-},
-{
-"mode": "registrable",
-"candidate": "t.me/trampo_online_rh_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "paypal24.com",
-"expected": "paypal24.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/thiago_sinais_vip_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "MT.0098765",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/company/bbva",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://vk.com/timur_tattoo_ufa_demo",
-"expected": "vk.com"
-},
-{
-"mode": "registrable",
-"candidate": "t.me/chicas_disponibles_vip_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "tinder.com",
-"expected": "tinder.com"
-},
-{
-"mode": "registrable",
-"candidate": "mailchimp.com",
-"expected": "mailchimp.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://linktr.ee/juniperdrawsdemo",
-"expected": "linktr.ee"
-},
-{
-"mode": "registrable",
-"candidate": "micros0ft.com",
-"expected": "micros0ft.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.tiktok.com/@elinavarromusicdemo",
-"expected": "tiktok.com"
-},
-{
-"mode": "registrable",
-"candidate": "amazon-payments.uk",
-"expected": "amazon-payments.uk"
-},
-{
-"mode": "registrable",
-"candidate": "0.05",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "https://nlebedev.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/li-headhunter-demo",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "这些话一听就是骗局：“稳赚不赔”“刷单日结”“转0.1个币返0.2个”“我是海外维和军官，加我WhatsApp”“中奖了先交邮费”。正规机构都不会这样说。社区讲座免费。",
-"expected": "正规机构都不会这样说.社区讲座免费"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.facebook.com/hermanoscruzmariachidemo",
-"expected": "facebook.com"
-},
-{
-"mode": "registrable",
-"candidate": "EE.UU",
-"expected": "ee.uu"
-},
-{
-"mode": "registrable",
-"candidate": "amazon-refund.co.uk",
-"expected": "amazon-refund.co.uk"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/verified_akk_store_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/criptonatal_premio_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://linktr.ee/rocio_entrena_demo",
-"expected": "linktr.ee"
-},
-{
-"mode": "registrable",
-"candidate": "tеlegrаm.org",
-"expected": "tеlegrаm.org"
-},
-{
-"mode": "registrable",
-"candidate": "t.me/taskpro_earn_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://careers.northwind-health.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://anabelenortiz.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://linktr.example/kayla_vip_demo",
-"expected": "linktr.example"
-},
-{
-"mode": "registrable",
-"candidate": "https://github.com/chentxdemo",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://soldemalaga.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.instagram.com/diegosalazardemo.foto",
-"expected": "instagram.com"
-},
-{
-"mode": "registrable",
-"candidate": "modem.com",
-"expected": "modem.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/chen_daidan_vip_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "bit.ly/dan-vip-signals-demo",
-"expected": "bit.ly"
-},
-{
-"mode": "registrable",
-"candidate": "例子.com",
-"expected": "例子.com"
-},
-{
-"mode": "registrable",
-"candidate": "R$2.000",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "https://wa.me/79705550123",
-"expected": "wa.me"
-},
-{
-"mode": "registrable",
-"candidate": "acmestudios.com",
-"expected": "acmestudios.com"
-},
-{
-"mode": "registrable",
-"candidate": "@",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "https://www.moralesplanning.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://profejavihistoria.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "binancefan.club",
-"expected": "binancefan.club"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/andres_senales_vip_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "notebook.com",
-"expected": "notebook.com"
-},
-{
-"mode": "registrable",
-"candidate": "acmecareers.org",
-"expected": "acmecareers.org"
-},
-{
-"mode": "registrable",
-"candidate": "acme.org.uk",
-"expected": "acme.org.uk"
-},
-{
-"mode": "registrable",
-"candidate": "acme-anything.com",
-"expected": "acme-anything.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://huanqiu-capital-invest.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.leeds.ac.uk",
-"expected": "leeds.ac.uk"
-},
-{
-"mode": "registrable",
-"candidate": "delta.net",
-"expected": "delta.net"
-},
-{
-"mode": "registrable",
-"candidate": "cuentas-viejas.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://usdt-free-claim.example.net",
-"expected": "example.net"
-},
-{
-"mode": "registrable",
-"candidate": "https://ethglobal.com/showcase/example",
-"expected": "ethglobal.com"
-},
-{
-"mode": "registrable",
-"candidate": "acmejobs.net",
-"expected": "acmejobs.net"
-},
-{
-"mode": "registrable",
-"candidate": "binance.us",
-"expected": "binance.us"
-},
-{
-"mode": "registrable",
-"candidate": "https://eth-duplica.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "apple.news",
-"expected": "apple.news"
-},
-{
-"mode": "registrable",
-"candidate": "metal.com",
-"expected": "metal.com"
-},
-{
-"mode": "registrable",
-"candidate": "instagram.com",
-"expected": "instagram.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://lichess.org/@/example",
-"expected": "lichess.org"
-},
-{
-"mode": "registrable",
-"candidate": "acme.jobs",
-"expected": "acme.jobs"
-},
-{
-"mode": "registrable",
-"candidate": "https://shop.example.taobao.com",
-"expected": "taobao.com"
-},
-{
-"mode": "registrable",
-"candidate": "paypad.io",
-"expected": "paypad.io"
-},
-{
-"mode": "registrable",
-"candidate": "https://vk.com/vtornik_band_demo",
-"expected": "vk.com"
-},
-{
-"mode": "registrable",
-"candidate": "deltaco.se",
-"expected": "deltaco.se"
-},
-{
-"mode": "registrable",
-"candidate": "telegramm.org",
-"expected": "telegramm.org"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/dimaplays_chat_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://live.bilibili.com/example",
-"expected": "bilibili.com"
-},
-{
-"mode": "registrable",
-"candidate": "t.me/mikefx_signals_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "$1.000",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "https://shop.acme.com/cart",
-"expected": "acme.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/loja_contas_tiktok_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "acrne.com",
-"expected": "acrne.com"
-},
-{
-"mode": "registrable",
-"candidate": "bucher.de",
-"expected": "bucher.de"
-},
-{
-"mode": "registrable",
-"candidate": "münchen.de",
-"expected": "münchen.de"
-},
-{
-"mode": "registrable",
-"candidate": "3.000",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "https://grishinphoto.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "appleton.org",
-"expected": "appleton.org"
-},
-{
-"mode": "registrable",
-"candidate": "https://wa.me/79705550165",
-"expected": "wa.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://wa.me/5529955550101",
-"expected": "wa.me"
-},
-{
-"mode": "registrable",
-"candidate": "maple.com",
-"expected": "maple.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://linktr.ee/personaldudademo",
-"expected": "linktr.ee"
-},
-{
-"mode": "registrable",
-"candidate": "https://shuafen-pro.example.net",
-"expected": "example.net"
-},
-{
-"mode": "registrable",
-"candidate": "https://prodoctorov.ru/example2",
-"expected": "prodoctorov.ru"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.avito.ru/user/example",
-"expected": "avito.ru"
-},
-{
-"mode": "registrable",
-"candidate": "wikileaks.org",
-"expected": "wikileaks.org"
-},
-{
-"mode": "registrable",
-"candidate": "microsoftie.blog",
-"expected": "microsoftie.blog"
-},
-{
-"mode": "registrable",
-"candidate": "paypa1-login.com",
-"expected": "paypa1-login.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://sorteio-elon.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/avoronin-dev-demo",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "googel.com",
-"expected": "googel.com"
-},
-{
-"mode": "registrable",
-"candidate": "paypalobjects.com",
-"expected": "paypalobjects.com"
-},
-{
-"mode": "registrable",
-"candidate": "пример-support.рф",
-"expected": "пример-support.рф"
-},
-{
-"mode": "registrable",
-"candidate": "BÜCHER.de",
-"expected": "bücher.de"
-},
-{
-"mode": "registrable",
-"candidate": "bınance.com",
-"expected": "bınance.com"
-},
-{
-"mode": "registrable",
-"candidate": "faceit.com",
-"expected": "faceit.com"
-},
-{
-"mode": "registrable",
-"candidate": "acme",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "10.0.0.1",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "https://hh.ru/resume/example3",
-"expected": "hh.ru"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/masha_draws_art_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://lardascriancas.example.org",
-"expected": "example.org"
-},
-{
-"mode": "registrable",
-"candidate": "https://airdrop-resgate.example.org",
-"expected": "example.org"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/svetlana_realty_nsk_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://dikidi.net/example",
-"expected": "dikidi.net"
-},
-{
-"mode": "registrable",
-"candidate": "https://kmorozov.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/anna-sokolova-hr-demo",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "xn--cme-5cd.com",
-"expected": "аcme.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://github.com/dpavlovdemo",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "$1.99",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "apple.de",
-"expected": "apple.de"
-},
-{
-"mode": "registrable",
-"candidate": "https://bit.ly/academia-empleo-demo",
-"expected": "bit.ly"
-},
-{
-"mode": "registrable",
-"candidate": "https://github.com/nlebedevdemo",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "acme.de",
-"expected": "acme.de"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.bloomandstem.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "shopify.com",
-"expected": "shopify.com"
-},
-{
-"mode": "registrable",
-"candidate": "пpимер.рф",
-"expected": "пpимер.рф"
-},
-{
-"mode": "registrable",
-"candidate": "https://contragolpes.example.org",
-"expected": "example.org"
-},
-{
-"mode": "registrable",
-"candidate": "microsoft.com.security-alert.co",
-"expected": "security-alert.co"
-},
-{
-"mode": "registrable",
-"candidate": "acme.com.co",
-"expected": "acme.com.co"
-},
-{
-"mode": "registrable",
-"candidate": "https://paypal.com@evil.io/login",
-"expected": "evil.io"
-},
-{
-"mode": "registrable",
-"candidate": "example.co.uk",
-"expected": "example.co.uk"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/sergey-kim-search-demo",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.xiaohongshu.com/user/profile/example3",
-"expected": "xiaohongshu.com"
-},
-{
-"mode": "registrable",
-"candidate": "acme.com.evil.io",
-"expected": "evil.io"
-},
-{
-"mode": "registrable",
-"candidate": "niken.jp",
-"expected": "niken.jp"
-},
-{
-"mode": "registrable",
-"candidate": "bit.ly/andres-vip-demo",
-"expected": "bit.ly"
-},
-{
-"mode": "registrable",
-"candidate": "amazon.de",
-"expected": "amazon.de"
-},
-{
-"mode": "registrable",
-"candidate": "R$1.000",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "https://www.instagram.com/patinhasdobemdemo",
-"expected": "instagram.com"
-},
-{
-"mode": "registrable",
-"candidate": "maks.nademo.vahte",
-"expected": "nademo.vahte"
-},
-{
-"mode": "registrable",
-"candidate": "bike.com",
-"expected": "bike.com"
-},
-{
-"mode": "registrable",
-"candidate": "paypal-account-update.com",
-"expected": "paypal-account-update.com"
-},
-{
-"mode": "registrable",
-"candidate": "airbus.com",
-"expected": "airbus.com"
-},
-{
-"mode": "registrable",
-"candidate": "applebees.com",
-"expected": "applebees.com"
-},
-{
-"mode": "registrable",
-"candidate": "diner.com",
-"expected": "diner.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://bnb-recompensas.example.org",
-"expected": "example.org"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/pedrohalvesdemo",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "microsoft-verify.net",
-"expected": "microsoft-verify.net"
-},
-{
-"mode": "registrable",
-"candidate": "https://isadoraramos.example.com/book",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://lotusdayspa.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://acme-careers.com/apply",
-"expected": "acme-careers.com"
-},
-{
-"mode": "registrable",
-"candidate": "envios-rapidos.example",
-"expected": "envios-rapidos.example"
-},
-{
-"mode": "registrable",
-"candidate": "https://sofia-bookings.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.instagram.com/seul_restaurante_demo",
-"expected": "instagram.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.jardimsecreto.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://bit.ly/academia-emprego-demo",
-"expected": "bit.ly"
-},
-{
-"mode": "registrable",
-"candidate": "https://benhartley-massage.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "striped.io",
-"expected": "striped.io"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/tg_h40_sh0p_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://oakridgepta.example.org",
-"expected": "example.org"
-},
-{
-"mode": "registrable",
-"candidate": "goggle.com",
-"expected": "goggle.com"
-},
-{
-"mode": "registrable",
-"candidate": "bücher-shop.de",
-"expected": "bücher-shop.de"
-},
-{
-"mode": "registrable",
-"candidate": "xn--paypl-6qa.com",
-"expected": "paypâl.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://elon-x-giveaway.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.instagram.com/juniperdrawsdemo",
-"expected": "instagram.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://nubank.com.br/carreiras",
-"expected": "nubank.com.br"
-},
-{
-"mode": "registrable",
-"candidate": "https://graceliuhomes.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/hr_amelia_jobs_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://vagas-canada.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/followers_shop_cheap_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "goolge.com",
-"expected": "goolge.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.youtube.com/@tylercooksdemo",
-"expected": "youtube.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/marcosribeirodemo",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "stack.com",
-"expected": "stack.com"
-},
-{
-"mode": "registrable",
-"candidate": "binance-airdrop.com",
-"expected": "binance-airdrop.com"
-},
-{
-"mode": "registrable",
-"candidate": "аmаzоn.co.uk",
-"expected": "аmаzоn.co.uk"
-},
-{
-"mode": "registrable",
-"candidate": "getacme.io",
-"expected": "getacme.io"
-},
-{
-"mode": "registrable",
-"candidate": "goggles.com",
-"expected": "goggles.com"
-},
-{
-"mode": "registrable",
-"candidate": "t.me/criptonatal_premio_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "paypal.co",
-"expected": "paypal.co"
-},
-{
-"mode": "registrable",
-"candidate": "amazonas.com.br",
-"expected": "amazonas.com.br"
-},
-{
-"mode": "registrable",
-"candidate": "burn.com",
-"expected": "burn.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://kpmg.com/xx/en/home/careers.html",
-"expected": "kpmg.com"
-},
-{
-"mode": "registrable",
-"candidate": "balance.com",
-"expected": "balance.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://vinisouza.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "acme-plumbing.com",
-"expected": "acme-plumbing.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://bit.ly/andres-vip-demo",
-"expected": "bit.ly"
-},
-{
-"mode": "registrable",
-"candidate": "telegram-airdrop.org",
-"expected": "telegram-airdrop.org"
-},
-{
-"mode": "registrable",
-"candidate": "motion.so",
-"expected": "motion.so"
-},
-{
-"mode": "registrable",
-"candidate": "paypal.com.co",
-"expected": "paypal.com.co"
-},
-{
-"mode": "registrable",
-"candidate": "telegram-premium-gift.com",
-"expected": "telegram-premium-gift.com"
-},
-{
-"mode": "registrable",
-"candidate": "microsoft-support.com",
-"expected": "microsoft-support.com"
-},
-{
-"mode": "registrable",
-"candidate": "paypa1.com.evil.io",
-"expected": "evil.io"
-},
-{
-"mode": "registrable",
-"candidate": "paypal.com.br",
-"expected": "paypal.com.br"
-},
-{
-"mode": "registrable",
-"candidate": "https://linktr.ee/sofi_cereza_x_demo",
-"expected": "linktr.ee"
-},
-{
-"mode": "registrable",
-"candidate": "https://wa.me/79705550191",
-"expected": "wa.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/+AbCdDemoSignal01",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/liming-cfp-demo",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.graceokaforphoto.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://discord.gg/example",
-"expected": "discord.gg"
-},
-{
-"mode": "registrable",
-"candidate": "uber.space",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "shop.example.de",
-"expected": "example.de"
-},
-{
-"mode": "registrable",
-"candidate": "https://bnb-recompensas-br.example.org",
-"expected": "example.org"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/kongtou_btc_cn_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/jonathanweissdemo",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "acme.co.uk.example.net",
-"expected": "example.net"
-},
-{
-"mode": "registrable",
-"candidate": "wikipedia.org",
-"expected": "wikipedia.org"
-},
-{
-"mode": "registrable",
-"candidate": "https://code4rena.com/@mira_audits_demo",
-"expected": "code4rena.com"
-},
-{
-"mode": "registrable",
-"candidate": "notion.com",
-"expected": "notion.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://aged-accs.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "trail.com",
-"expected": "trail.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://valentinarios.example.com/book",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.goofish.com/item?id=example2",
-"expected": "goofish.com"
-},
-{
-"mode": "registrable",
-"candidate": "www.binance.us",
-"expected": "binance.us"
-},
-{
-"mode": "registrable",
-"candidate": "dr.xudemo.diary。",
-"expected": "xudemo.diary"
-},
-{
-"mode": "registrable",
-"candidate": "https://bnb-rewards.example.org",
-"expected": "example.org"
-},
-{
-"mode": "registrable",
-"candidate": "recupera-fondos.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "otherwise.org",
-"expected": "otherwise.org"
-},
-{
-"mode": "registrable",
-"candidate": "https://open.spotify.com/artist/example",
-"expected": "spotify.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://kovaleva-fin.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "wa.me/447700900151",
-"expected": "wa.me"
-},
-{
-"mode": "registrable",
-"candidate": "t.me/remotejobs4u_hr_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://wa.me/19155550121",
-"expected": "wa.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.diegosalazarfoto.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://hh.ru/resume/example2",
-"expected": "hh.ru"
-},
-{
-"mode": "registrable",
-"candidate": "g00gle.com",
-"expected": "g00gle.com"
-},
-{
-"mode": "registrable",
-"candidate": "orange-county.gov",
-"expected": "orange-county.gov"
-},
-{
-"mode": "registrable",
-"candidate": "sport1.de",
-"expected": "sport1.de"
-},
-{
-"mode": "registrable",
-"candidate": "mypaypal.org",
-"expected": "mypaypal.org"
-},
-{
-"mode": "registrable",
-"candidate": "discord.gg",
-"expected": "discord.gg"
-},
-{
-"mode": "registrable",
-"candidate": "https://swiftship-logistics.example/apply",
-"expected": "swiftship-logistics.example"
-},
-{
-"mode": "registrable",
-"candidate": "huber.de",
-"expected": "huber.de"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.etsy.com/shop/HanaSatoCeramicsDemo",
-"expected": "etsy.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.vagaro.com/glowhairstudiodemo",
-"expected": "vagaro.com"
-},
-{
-"mode": "registrable",
-"candidate": "paypal.net",
-"expected": "paypal.net"
-},
-{
-"mode": "registrable",
-"candidate": "t.me",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "paypalcom.net",
-"expected": "paypalcom.net"
-},
-{
-"mode": "registrable",
-"candidate": "targeting.io",
-"expected": "targeting.io"
-},
-{
-"mode": "registrable",
-"candidate": "ftp://files.paypa1.com:21/",
-"expected": "paypa1.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/rachelkim-talent-demo",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://user@paypa1.com/",
-"expected": "paypa1.com"
-},
-{
-"mode": "registrable",
-"candidate": "amazonn.co.uk",
-"expected": "amazonn.co.uk"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/remotejobs4u_hr_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "192.168.1.1",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "https://viralboost.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "nation.com",
-"expected": "nation.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.etsy.com/shop/TallerAlbaDemo",
-"expected": "etsy.com"
-},
-{
-"mode": "registrable",
-"candidate": "telegra.ph",
-"expected": "telegra.ph"
-},
-{
-"mode": "registrable",
-"candidate": "https://vk.com/ilya_photo_spb_demo",
-"expected": "vk.com"
-},
-{
-"mode": "registrable",
-"candidate": "strip.com",
-"expected": "strip.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/nina_flowers_tula_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://bit.ly/resgate-premio-demo",
-"expected": "bit.ly"
-},
-{
-"mode": "registrable",
-"candidate": "$40.000",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/jordanellisdemo",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "pay-pal.com",
-"expected": "pay-pal.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://example.org/acme.com/login",
-"expected": "example.org"
-},
-{
-"mode": "registrable",
-"candidate": "google-login.com",
-"expected": "google-login.com"
-},
-{
-"mode": "registrable",
-"candidate": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "docs.google.com",
-"expected": "google.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/marcus_pipsdaily_vip_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://github.com/sunhao-audit-demo",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "paypaI.com",
-"expected": "paypai.com"
-},
-{
-"mode": "registrable",
-"candidate": "brunodemo.embarcado",
-"expected": "brunodemo.embarcado"
-},
-{
-"mode": "registrable",
-"candidate": "paypal-login.com",
-"expected": "paypal-login.com"
-},
-{
-"mode": "registrable",
-"candidate": "bit.ly/reclama-premio-demo",
-"expected": "bit.ly"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/virt_priv_room_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://shop.acme.com/cart?id=1",
-"expected": "acme.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://diegoseguridad.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://github.com/vikagusevademo",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "R$5.000",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "R$1.500",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "telegrram.org",
-"expected": "telegrram.org"
-},
-{
-"mode": "registrable",
-"candidate": "paypal.com.evil.io",
-"expected": "evil.io"
-},
-{
-"mode": "registrable",
-"candidate": "example.net",
-"expected": "example.net"
-},
-{
-"mode": "registrable",
-"candidate": "bit.ly/claim-prize-now-demo",
-"expected": "bit.ly"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.instagram.com/marissabakesdemo",
-"expected": "instagram.com"
-},
-{
-"mode": "registrable",
-"candidate": "binance-airdrop.io",
-"expected": "binance-airdrop.io"
-},
-{
-"mode": "registrable",
-"candidate": "http://acme.com.evil.io/x",
-"expected": "evil.io"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/zhenya_fit_blog_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/wulei-growth-demo",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://jobs.bytedance.com",
-"expected": "bytedance.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://lebedev-fin.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "arnazon.co.uk",
-"expected": "arnazon.co.uk"
-},
-{
-"mode": "registrable",
-"candidate": "wa.me/447700900123",
-"expected": "wa.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://wa.me/447700900188",
-"expected": "wa.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://support.ledgerline.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "googlesecurity.net",
-"expected": "googlesecurity.net"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/senalesvipfxdemo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "amzaon.co.uk",
-"expected": "amzaon.co.uk"
-},
-{
-"mode": "registrable",
-"candidate": "xn--bcher-kva.de",
-"expected": "bücher.de"
-},
-{
-"mode": "registrable",
-"candidate": "R$2.500",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "https://nova-claim.example",
-"expected": "nova-claim.example"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/pabloortegademo",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "g0ogle-support.com",
-"expected": "g0ogle-support.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://wa.me/447700900123",
-"expected": "wa.me"
-},
-{
-"mode": "registrable",
-"candidate": "paypall.com",
-"expected": "paypall.com"
-},
-{
-"mode": "registrable",
-"candidate": "acme-careers.com",
-"expected": "acme-careers.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://vyplaty-grazhdanam.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "luciademo.enterreno",
-"expected": "luciademo.enterreno"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/usdt_razdacha_event_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://scholar.google.com/citations?user=example",
-"expected": "google.com"
-},
-{
-"mode": "registrable",
-"candidate": "nikel.com",
-"expected": "nikel.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.tiktok.com/@camicocina_demo",
-"expected": "tiktok.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.douyin.com/user/example2",
-"expected": "douyin.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://mari-packs.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "b.i.t.c.o.i.n",
-"expected": "i.n"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/dasha_smm_cases_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.instagram.com/graceokafordemo.photo",
-"expected": "instagram.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://fingram-ksenia.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "djmarlow.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "b́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́inance",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "nytimes.com",
-"expected": "nytimes.com"
-},
-{
-"mode": "registrable",
-"candidate": "vista.com",
-"expected": "vista.com"
-},
-{
-"mode": "registrable",
-"candidate": "中国.cn",
-"expected": "中国.cn"
-},
-{
-"mode": "registrable",
-"candidate": "apple-tree.org",
-"expected": "apple-tree.org"
-},
-{
-"mode": "registrable",
-"candidate": "median.com",
-"expected": "median.com"
-},
-{
-"mode": "registrable",
-"candidate": "blnance.com",
-"expected": "blnance.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://vk.com/kolosok_bakery_demo",
-"expected": "vk.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://github.com/avoronindemo",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "google.com.hk.evil.net",
-"expected": "evil.net"
-},
-{
-"mode": "registrable",
-"candidate": "gooogle.com",
-"expected": "gooogle.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://github.com/jordanellisdemo",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://wa.me/447700900311",
-"expected": "wa.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://consulta-beneficio.example.net",
-"expected": "example.net"
-},
-{
-"mode": "registrable",
-"candidate": "localhost",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "t.me/loja_contas_tiktok_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "amazon-rainforest.org",
-"expected": "amazon-rainforest.org"
-},
-{
-"mode": "registrable",
-"candidate": "supportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportbinance",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "https://github.com/pedrohalvesdemo",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.amazon.com/hz/wishlist/ls/EXAMPLE",
-"expected": "amazon.com"
-},
-{
-"mode": "registrable",
-"candidate": "mail.example.org",
-"expected": "example.org"
-},
-{
-"mode": "registrable",
-"candidate": "secure.paypal.com.login.example.net",
-"expected": "example.net"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/mama_freelance_notes_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "HTTPS://Example.ORG:443/x?y#z",
-"expected": "example.org"
-},
-{
-"mode": "registrable",
-"candidate": "fb.com",
-"expected": "fb.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://github.com/linhao-example",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "delta-faucet.com",
-"expected": "delta-faucet.com"
-},
-{
-"mode": "registrable",
-"candidate": "signals.com",
-"expected": "signals.com"
-},
-{
-"mode": "registrable",
-"candidate": "sky.de",
-"expected": "sky.de"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/trabajos_online_rrhh_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "$9.99",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "https://paypa1.com/signin?country=us",
-"expected": "paypa1.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://aguasclaras-spa.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "visage.com",
-"expected": "visage.com"
-},
-{
-"mode": "registrable",
-"candidate": "sub.example.com.au",
-"expected": "example.com.au"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/belova_product_photo_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "acme-hr.com",
-"expected": "acme-hr.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/tiktok_accs_shop_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.floristeriaazahar.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://shop.example.taobao.com/orange",
-"expected": "taobao.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://bit.ly/thiago-vip-demo",
-"expected": "bit.ly"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.contabsouza.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "binance.com.wallet-connect.app",
-"expected": "wallet-connect.app"
-},
-{
-"mode": "registrable",
-"candidate": "paypal.cm",
-"expected": "paypal.cm"
-},
-{
-"mode": "registrable",
-"candidate": "ﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺ",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "mісrоsoft.com",
-"expected": "mісrоsoft.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/apex_vip_room_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/criptonavidad_premio_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "binance-wallet.net",
-"expected": "binance-wallet.net"
-},
-{
-"mode": "registrable",
-"candidate": "spotify.com",
-"expected": "spotify.com"
-},
-{
-"mode": "registrable",
-"candidate": "paypl.com",
-"expected": "paypl.com"
-},
-{
-"mode": "registrable",
-"candidate": "t.me/private_girls_room_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "amazing.com",
-"expected": "amazing.com"
-},
-{
-"mode": "registrable",
-"candidate": "PAYPAI.COM",
-"expected": "paypai.com"
-},
-{
-"mode": "registrable",
-"candidate": "g.r.a.t.i.s",
-"expected": "i.s"
-},
-{
-"mode": "registrable",
-"candidate": "paypal-login.web.app",
-"expected": "paypal-login.web.app"
-},
-{
-"mode": "registrable",
-"candidate": "https://hh.ru/resume/example",
-"expected": "hh.ru"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/tarefas_pagas_hoje_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "hr-acme.net",
-"expected": "hr-acme.net"
-},
-{
-"mode": "registrable",
-"candidate": "https://kenji.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "wisely.com",
-"expected": "wisely.com"
-},
-{
-"mode": "registrable",
-"candidate": "my-telegram.org",
-"expected": "my-telegram.org"
-},
-{
-"mode": "registrable",
-"candidate": "contabsouza.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://help.xingqiao-wallet.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/taskpro_earn_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "уandex.ru",
-"expected": "уandex.ru"
-},
-{
-"mode": "registrable",
-"candidate": "bitbucket.org",
-"expected": "bitbucket.org"
-},
-{
-"mode": "registrable",
-"candidate": "telegram.org.claim-bonus.xyz",
-"expected": "claim-bonus.xyz"
-},
-{
-"mode": "registrable",
-"candidate": "返0.02",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "durov.com",
-"expected": "durov.com"
-},
-{
-"mode": "registrable",
-"candidate": "ilovegoogle.org",
-"expected": "ilovegoogle.org"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/nirvana_relax_spa_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/maria_profit_club_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "google.com.ua.verify.cc",
-"expected": "verify.cc"
-},
-{
-"mode": "registrable",
-"candidate": "appel.nl",
-"expected": "appel.nl"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.farfetch.com/careers",
-"expected": "farfetch.com"
-},
-{
-"mode": "registrable",
-"candidate": "binder.com",
-"expected": "binder.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.gestorialopez.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "chaser.io",
-"expected": "chaser.io"
-},
-{
-"mode": "registrable",
-"candidate": "paypalsupport.net",
-"expected": "paypalsupport.net"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/rosiesbakerymenudemo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://nakrutka-smm-pro.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/venta_seguidores_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://careers-meli.mercadolibre.com",
-"expected": "mercadolibre.com"
-},
-{
-"mode": "registrable",
-"candidate": "ցoogle.com",
-"expected": "ցoogle.com"
-},
-{
-"mode": "registrable",
-"candidate": "smith.com",
-"expected": "smith.com"
-},
-{
-"mode": "registrable",
-"candidate": "john.smith",
-"expected": "john.smith"
-},
-{
-"mode": "registrable",
-"candidate": "https://marina-smm.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "http://[::1]/acme.com",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "https://suqing.example.com/portfolio",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://vozvrat-fond.example.org",
-"expected": "example.org"
-},
-{
-"mode": "registrable",
-"candidate": "https://twitch.example.com/eltiogamerdemo",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://wa.me/85255502388",
-"expected": "wa.me"
-},
-{
-"mode": "registrable",
-"candidate": "jobs.eu.acme.co.uk",
-"expected": "acme.co.uk"
 },
 {
 "mode": "registrable",
@@ -62609,157 +61838,7 @@
 },
 {
 "mode": "registrable",
-"candidate": "youtu.be",
-"expected": "youtu.be"
-},
-{
-"mode": "registrable",
-"candidate": "рауpal.com",
-"expected": "рауpal.com"
-},
-{
-"mode": "registrable",
-"candidate": "amara.in.thedemo.field",
-"expected": "thedemo.field"
-},
-{
-"mode": "registrable",
-"candidate": "parcel-forwarding.example",
-"expected": "parcel-forwarding.example"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/sinaisviptraderdemo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://github.com/alexchen-eth-demo",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "microsoftt.com",
-"expected": "microsoftt.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.zcool.com.cn/u/example",
-"expected": "zcool.com.cn"
-},
-{
-"mode": "registrable",
-"candidate": "acme123.com",
-"expected": "acme123.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.behance.net/danitorresdemo",
-"expected": "behance.net"
-},
-{
-"mode": "registrable",
-"candidate": "microsooft.com",
-"expected": "microsooft.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://bit.ly/dca-enroll-demo",
-"expected": "bit.ly"
-},
-{
-"mode": "registrable",
-"candidate": "https://invest-kapital-group.example.com/start",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://vk.com/lavanda_salon_demo",
-"expected": "vk.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://xiaozhou-yunying.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "асmе.com",
-"expected": "асmе.com"
-},
-{
-"mode": "registrable",
-"candidate": "t.me/garotas_disponiveis_vip_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "binance.io",
-"expected": "binance.io"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.lucasandradefoto.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://ethsamba.org",
-"expected": "ethsamba.org"
-},
-{
-"mode": "registrable",
-"candidate": "https://space.bilibili.com/example11",
-"expected": "bilibili.com"
-},
-{
-"mode": "registrable",
-"candidate": "coinbase.de",
-"expected": "coinbase.de"
-},
-{
-"mode": "registrable",
-"candidate": "acme.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://mirror.xyz/oliviademo",
-"expected": "mirror.xyz"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/tomasaguirredemo",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.xiaohongshu.com/user/profile/example2",
-"expected": "xiaohongshu.com"
-},
-{
-"mode": "registrable",
-"candidate": "binance.com",
-"expected": "binance.com"
-},
-{
-"mode": "registrable",
-"candidate": "airdrop-resgate.example.org",
-"expected": "example.org"
-},
-{
-"mode": "registrable",
-"candidate": "https://github.com/kmorozovdemo",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://wa.me/79705550178",
-"expected": "wa.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://career.severnye-sistemy.example.com",
+"candidate": "https://nakrutka-smm-pro.example.com",
 "expected": "example.com"
 },
 {
@@ -62769,648 +61848,13 @@
 },
 {
 "mode": "registrable",
-"candidate": "metallica.com",
-"expected": "metallica.com"
-},
-{
-"mode": "registrable",
-"candidate": "acme.github.io",
-"expected": "acme.github.io"
-},
-{
-"mode": "registrable",
-"candidate": "0.02",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/artem_signals_pro_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://nj.lianjia.com",
-"expected": "lianjia.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://job.alibaba.com",
-"expected": "alibaba.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.instagram.com/yogawithleahdemo",
-"expected": "instagram.com"
-},
-{
-"mode": "registrable",
-"candidate": "bіnаnce.com",
-"expected": "bіnаnce.com"
-},
-{
-"mode": "registrable",
-"candidate": "pavel-durov-official.com",
-"expected": "pavel-durov-official.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://butie-lingqu.example.org",
-"expected": "example.org"
-},
-{
-"mode": "registrable",
-"candidate": "gitlab.com",
-"expected": "gitlab.com"
-},
-{
-"mode": "registrable",
-"candidate": "t.me/criptonavidad_premio_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.amazon.jobs",
-"expected": "amazon.jobs"
-},
-{
-"mode": "registrable",
-"candidate": "https://chainline-recover.example.net",
-"expected": "example.net"
-},
-{
-"mode": "registrable",
-"candidate": "https://usdt-claim.example.com",
+"candidate": "https://shop.example.com/xiaoyang",
 "expected": "example.com"
 },
 {
 "mode": "registrable",
-"candidate": "https://btc-sorteo.example.net",
-"expected": "example.net"
-},
-{
-"mode": "registrable",
-"candidate": "$1.200",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "https://www.elo7.com.br/maosdebarrodemo",
-"expected": "elo7.com.br"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.idealista.com",
-"expected": "idealista.com"
-},
-{
-"mode": "registrable",
-"candidate": "viralboost.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/priya-natarajan-example",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "not a domain",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "pineapple.com",
-"expected": "pineapple.com"
-},
-{
-"mode": "registrable",
-"candidate": "bbc.co.uk",
-"expected": "bbc.co.uk"
-},
-{
-"mode": "registrable",
-"candidate": "xn--mnchen-3ya.de",
-"expected": "münchen.de"
-},
-{
-"mode": "registrable",
-"candidate": "p4ypal.com",
-"expected": "p4ypal.com"
-},
-{
-"mode": "registrable",
-"candidate": "paypal.github.io",
-"expected": "paypal.github.io"
-},
-{
-"mode": "registrable",
-"candidate": "acme-login.com",
-"expected": "acme-login.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://ton-airdrop-claim.example.net",
-"expected": "example.net"
-},
-{
-"mode": "registrable",
-"candidate": "rabota-evropa.example",
-"expected": "rabota-evropa.example"
-},
-{
-"mode": "registrable",
-"candidate": "https://github.com/samadeyemidemo",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/e-krylov-demo",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://profi.ru/profile/example",
-"expected": "profi.ru"
-},
-{
-"mode": "registrable",
-"candidate": "https://lumen-resgate.example",
-"expected": "lumen-resgate.example"
-},
-{
-"mode": "registrable",
-"candidate": "https://twitch.example.com/kotgamesdemo",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://vyplaty-fond.example.org",
-"expected": "example.org"
-},
-{
-"mode": "registrable",
-"candidate": "https://careers.tencent.com",
-"expected": "tencent.com"
-},
-{
-"mode": "registrable",
-"candidate": "apply.com",
-"expected": "apply.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.twitch.tv/pixelpete_live_demo",
-"expected": "twitch.tv"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.xiaohongshu.com/user/profile/example9",
-"expected": "xiaohongshu.com"
-},
-{
-"mode": "registrable",
-"candidate": "ikerdemo.amarre",
-"expected": "ikerdemo.amarre"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/chicas_disponibles_vip_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "paypal-secure.com",
-"expected": "paypal-secure.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://github.com/sashanovikovdemo",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://ajuda.carteiraipe.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "f.r.e.e",
-"expected": "e.e"
-},
-{
-"mode": "registrable",
-"candidate": "https://wa.me/17865550112",
-"expected": "wa.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://nicovera.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "squared.com",
-"expected": "squared.com"
-},
-{
-"mode": "registrable",
-"candidate": "𝟭.𝟮𝟬𝟬",
-"expected": "𝟭.𝟮𝟬𝟬"
-},
-{
-"mode": "registrable",
-"candidate": "http://[2001:db8::1]/",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "notpaypal.fun",
-"expected": "notpaypal.fun"
-},
-{
-"mode": "registrable",
-"candidate": "@@@@@@@@@@",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "bookings.com",
-"expected": "bookings.com"
-},
-{
-"mode": "registrable",
-"candidate": "johnsmith.net",
-"expected": "johnsmith.net"
-},
-{
-"mode": "registrable",
-"candidate": "1000粉只要19.9元，下单秒到。",
-"expected": "1000粉只要19.9元，下单秒到"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/lei-wang-recruiter-demo",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "finder.com",
-"expected": "finder.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://alertaestafas.example.org",
-"expected": "example.org"
-},
-{
-"mode": "registrable",
-"candidate": "amazon.org.uk",
-"expected": "amazon.org.uk"
-},
-{
-"mode": "registrable",
-"candidate": "https://space.bilibili.com/example10",
-"expected": "bilibili.com"
-},
-{
-"mode": "registrable",
-"candidate": "R$3.000",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "telegram.org.ru",
-"expected": "telegram.org.ru"
-},
-{
-"mode": "registrable",
-"candidate": "news24.com",
-"expected": "news24.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://about.gitlab.com/jobs/",
-"expected": "gitlab.com"
-},
-{
-"mode": "registrable",
-"candidate": "ac-me.com",
-"expected": "ac-me.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/fin_bez_paniki_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.fisherinsurance.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "wa.me",
-"expected": "wa.me"
-},
-{
-"mode": "registrable",
-"candidate": "paypal-com.net",
-"expected": "paypal-com.net"
-},
-{
-"mode": "registrable",
-"candidate": "rnicrosoft-login.com",
-"expected": "rnicrosoft-login.com"
-},
-{
-"mode": "registrable",
-"candidate": "googleusercontent.com",
-"expected": "googleusercontent.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://soundcloud.com/djmarlowdemo",
-"expected": "soundcloud.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/javimolinademo",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://careers.microsoft.com",
-"expected": "microsoft.com"
-},
-{
-"mode": "registrable",
-"candidate": "apple.stackexchange.com",
-"expected": "stackexchange.com"
-},
-{
-"mode": "registrable",
-"candidate": "telegrarn.org",
-"expected": "telegrarn.org"
-},
-{
-"mode": "registrable",
-"candidate": "acme.co.uk",
-"expected": "acme.co.uk"
-},
-{
-"mode": "registrable",
-"candidate": "irina.docdemo.diary",
-"expected": "docdemo.diary"
-},
-{
-"mode": "registrable",
-"candidate": "paypal-support.co.uk",
-"expected": "paypal-support.co.uk"
-},
-{
-"mode": "registrable",
-"candidate": "stackoverflow.com",
-"expected": "stackoverflow.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/mironov_bonds_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "github.com",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "例⼦.中国",
-"expected": "例⼦.中国"
-},
-{
-"mode": "registrable",
-"candidate": "https://github.com/lucas-ferraz-example",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://airdrop-reclamar.example.org",
-"expected": "example.org"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.instagram.com/camicocina_demo",
-"expected": "instagram.com"
-},
-{
-"mode": "registrable",
-"candidate": "mircosoft.com",
-"expected": "mircosoft.com"
-},
-{
-"mode": "registrable",
-"candidate": "binance-support.com",
-"expected": "binance-support.com"
-},
-{
-"mode": "registrable",
-"candidate": "discourse.org",
-"expected": "discourse.org"
-},
-{
-"mode": "registrable",
-"candidate": "telegram.og",
-"expected": "telegram.og"
-},
-{
-"mode": "registrable",
-"candidate": "https://500px.com.cn/example",
-"expected": "500px.com.cn"
-},
-{
-"mode": "registrable",
-"candidate": "https://olgasbakery.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://github.com/roman-audit-demo",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "go-ogle.com",
-"expected": "go-ogle.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/carolina-ruiz-example",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://wa.me/14155550133",
-"expected": "wa.me"
-},
-{
-"mode": "registrable",
-"candidate": "example-careers.com",
-"expected": "example-careers.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://github.com/liuyang-dev-demo",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://guangying.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "login-paypal.com",
-"expected": "login-paypal.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://finanzasclaras.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "mail.example.net",
-"expected": "example.net"
-},
-{
-"mode": "registrable",
-"candidate": "gоoglе.com",
-"expected": "gоoglе.com"
-},
-{
-"mode": "registrable",
-"candidate": "microsoft.cm",
-"expected": "microsoft.cm"
-},
-{
-"mode": "registrable",
-"candidate": "https://twitch.example.com/pixelpaigedemo",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://pedroseguranca.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "grapple.com",
-"expected": "grapple.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://jardimzen.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://recupera-fundos.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "looking.com",
-"expected": "looking.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://priya-chem.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/company/gitlab-com",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.behance.net/fatimaalsayeddemo",
-"expected": "behance.net"
-},
-{
-"mode": "registrable",
-"candidate": "https://linktr.ee/valeriosdemo.art",
-"expected": "linktr.ee"
-},
-{
-"mode": "registrable",
-"candidate": "acme-jobs.co.uk",
-"expected": "acme-jobs.co.uk"
-},
-{
-"mode": "registrable",
-"candidate": "ajie.atdemo.sea，都是海上日落。",
-"expected": "atdemo.sea，都是海上日落"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.xiaohongshu.com/user/profile/example4",
-"expected": "xiaohongshu.com"
-},
-{
-"mode": "registrable",
-"candidate": "rnicrosoft.com",
-"expected": "rnicrosoft.com"
-},
-{
-"mode": "registrable",
-"candidate": "5.000",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "https://fisiojaviermolina.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://github.com/oliviagrantdemo",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://nevskydom.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.xiaohongshu.com/user/profile/example8",
-"expected": "xiaohongshu.com"
-},
-{
-"mode": "registrable",
-"candidate": "googIe.com",
-"expected": "googie.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://careers.grupobimbo.com",
-"expected": "grupobimbo.com"
-},
-{
-"mode": "registrable",
-"candidate": "microsoft.com.evil.github.io",
-"expected": "evil.github.io"
-},
-{
-"mode": "registrable",
-"candidate": "recupera-fundos.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://kongtou-lingqu.example",
-"expected": "kongtou-lingqu.example"
+"candidate": "https://www.planejar.org.br",
+"expected": "planejar.org.br"
 },
 {
 "mode": "registrable",
@@ -63419,133 +61863,13 @@
 },
 {
 "mode": "registrable",
-"candidate": "https://scamwatch-volunteers.example.org",
-"expected": "example.org"
+"candidate": "microsoftonline-login.com",
+"expected": "microsoftonline-login.com"
 },
 {
 "mode": "registrable",
-"candidate": "a b.com",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "amazon.co.uk.orders.info",
-"expected": "orders.info"
-},
-{
-"mode": "registrable",
-"candidate": "пример.рф",
-"expected": "пример.рф"
-},
-{
-"mode": "registrable",
-"candidate": "amazon.jobs",
-"expected": "amazon.jobs"
-},
-{
-"mode": "registrable",
-"candidate": "https://wa.me/79705550134",
-"expected": "wa.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/usdt_razdacha_demo_bot",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "cooking.com",
-"expected": "cooking.com"
-},
-{
-"mode": "registrable",
-"candidate": "‮‭ binance",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "login-acme.com",
-"expected": "login-acme.com"
-},
-{
-"mode": "registrable",
-"candidate": "web.de",
-"expected": "web.de"
-},
-{
-"mode": "registrable",
-"candidate": "https://marcelotavares.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://daryakim.example.com/portfolio",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "micr0s0ft-account.com",
-"expected": "micr0s0ft-account.com"
-},
-{
-"mode": "registrable",
-"candidate": "mike.com",
-"expected": "mike.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://help.polus-wallet.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://jobs.yuanhang-tech.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "targets.com",
-"expected": "targets.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.instagram.com/valeriosdemo.art",
-"expected": "instagram.com"
-},
-{
-"mode": "registrable",
-"candidate": "acme.com.ru",
-"expected": "acme.com.ru"
-},
-{
-"mode": "registrable",
-"candidate": "airdrop-reclamar.example.org",
-"expected": "example.org"
-},
-{
-"mode": "registrable",
-"candidate": "advisa.se",
-"expected": "advisa.se"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/viniciusteixeirademo",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://ethlatam.org",
-"expected": "ethlatam.org"
-},
-{
-"mode": "registrable",
-"candidate": "https://alinesocial.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.avito.ru/moskva/mebel/example",
-"expected": "avito.ru"
+"candidate": "google.com.hk.evil.example",
+"expected": "evil.example"
 },
 {
 "mode": "registrable",
@@ -63554,173 +61878,33 @@
 },
 {
 "mode": "registrable",
-"candidate": "t.me/trabajos_online_rrhh_demo",
-"expected": "t.me"
+"candidate": "https://chainline-recover.example.net",
+"expected": "example.net"
 },
 {
 "mode": "registrable",
-"candidate": "binance.com.ru",
-"expected": "binance.com.ru"
+"candidate": "https://www.instagram.com/graceokafordemo.photo",
+"expected": "instagram.com"
 },
 {
 "mode": "registrable",
-"candidate": "renatademo.emcampo",
-"expected": "renatademo.emcampo"
+"candidate": "https://shop.example.taobao.com",
+"expected": "taobao.com"
 },
 {
 "mode": "registrable",
-"candidate": "t.me/cryptosanta_claim_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "snapple.com",
-"expected": "snapple.com"
-},
-{
-"mode": "registrable",
-"candidate": "facebook.de",
-"expected": "facebook.de"
-},
-{
-"mode": "registrable",
-"candidate": "microsoftonline-login.com",
-"expected": "microsoftonline-login.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://twitch.example.com/guijogademo",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "metaphor.io",
-"expected": "metaphor.io"
-},
-{
-"mode": "registrable",
-"candidate": "яндекс.рф",
-"expected": "яндекс.рф"
-},
-{
-"mode": "registrable",
-"candidate": "https://zhaopin.haoliansuo.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://bit.ly/remote-job-300-day-demo",
+"candidate": "bit.ly/claim-prize-now-demo",
 "expected": "bit.ly"
 },
 {
 "mode": "registrable",
-"candidate": "t.me/tareas_pagadas_hoy_demo",
+"candidate": "envios-rapidos.example",
+"expected": "envios-rapidos.example"
+},
+{
+"mode": "registrable",
+"candidate": "t.me/remotejobs4u_hr_demo",
 "expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.zhihu.com/people/example",
-"expected": "zhihu.com"
-},
-{
-"mode": "registrable",
-"candidate": "zoomer.com",
-"expected": "zoomer.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/alexchen-eth-demo",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.douyin.com/user/example",
-"expected": "douyin.com"
-},
-{
-"mode": "registrable",
-"candidate": "ninademo.privshows",
-"expected": "ninademo.privshows"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/free_usdt_drop_demo_bot",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/tienda_cuentas_tiktok_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "xn--pypal-4ve.com",
-"expected": "pаypal.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://github.com/thiagonunesdemo",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://klyuch-sochi.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "acme.fr",
-"expected": "acme.fr"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.twitch.tv/gordaogamerdemo",
-"expected": "twitch.tv"
-},
-{
-"mode": "registrable",
-"candidate": "slick.com",
-"expected": "slick.com"
-},
-{
-"mode": "registrable",
-"candidate": "finance.com",
-"expected": "finance.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.twitch.tv/eltiogamer_tv_demo",
-"expected": "twitch.tv"
-},
-{
-"mode": "registrable",
-"candidate": "https://pavel-sec.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.zhihu.com/people/example2",
-"expected": "zhihu.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://kensato.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "beta.com",
-"expected": "beta.com"
-},
-{
-"mode": "registrable",
-"candidate": "binanceclaim.com",
-"expected": "binanceclaim.com"
-},
-{
-"mode": "registrable",
-"candidate": "accounts-google.com",
-"expected": "accounts-google.com"
 },
 {
 "mode": "registrable",
@@ -63729,33 +61913,228 @@
 },
 {
 "mode": "registrable",
-"candidate": "HTTP://PAYPAL.COM.EVIL.IO:8080/x",
-"expected": "evil.io"
+"candidate": "https://www.xiaohongshu.com/user/profile/example7",
+"expected": "xiaohongshu.com"
 },
 {
 "mode": "registrable",
-"candidate": "paypal.com-login.io",
-"expected": "com-login.io"
+"candidate": "a-cme.com",
+"expected": "a-cme.com"
 },
 {
 "mode": "registrable",
-"candidate": "https://t.me/katya_travels_demo",
+"candidate": "tuber.com",
+"expected": "tuber.com"
+},
+{
+"mode": "registrable",
+"candidate": "t.me",
 "expected": "t.me"
 },
 {
 "mode": "registrable",
-"candidate": "telegrma.org",
-"expected": "telegrma.org"
+"candidate": "micr0s0ft-account.com",
+"expected": "micr0s0ft-account.com"
 },
 {
 "mode": "registrable",
-"candidate": "$3.200",
+"candidate": "acme.com.ru",
+"expected": "acme.com.ru"
+},
+{
+"mode": "registrable",
+"candidate": "pay-pal.com",
+"expected": "pay-pal.com"
+},
+{
+"mode": "registrable",
+"candidate": "blnance.com",
+"expected": "blnance.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://bit.ly/academia-empleo-demo",
+"expected": "bit.ly"
+},
+{
+"mode": "registrable",
+"candidate": "binance-airdrop.io",
+"expected": "binance-airdrop.io"
+},
+{
+"mode": "registrable",
+"candidate": "‮‭ binance",
 "expected": null
 },
 {
 "mode": "registrable",
-"candidate": "https://usdt-gratis.example.com",
+"candidate": "https://www.amazon.jobs",
+"expected": "amazon.jobs"
+},
+{
+"mode": "registrable",
+"candidate": "t.me/trabajos_online_rrhh_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "apple.de",
+"expected": "apple.de"
+},
+{
+"mode": "registrable",
+"candidate": "p4ypal.com",
+"expected": "p4ypal.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://wa.me/79705550191",
+"expected": "wa.me"
+},
+{
+"mode": "registrable",
+"candidate": "acme-recruiting.com",
+"expected": "acme-recruiting.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://swiftship-logistics.example/apply",
+"expected": "swiftship-logistics.example"
+},
+{
+"mode": "registrable",
+"candidate": "docs.google.com",
+"expected": "google.com"
+},
+{
+"mode": "registrable",
+"candidate": "telegrám.org",
+"expected": "telegrám.org"
+},
+{
+"mode": "registrable",
+"candidate": "trail.com",
+"expected": "trail.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.behance.net/leticiarochademo",
+"expected": "behance.net"
+},
+{
+"mode": "registrable",
+"candidate": "a b.com",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "https://cuentas-viejas.example.com",
 "expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://scamwatch-volunteers.example.org",
+"expected": "example.org"
+},
+{
+"mode": "registrable",
+"candidate": "uber.space",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "parcel-forwarding.example",
+"expected": "parcel-forwarding.example"
+},
+{
+"mode": "registrable",
+"candidate": "https://twitch.example.com/pixelpaigedemo",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "3.000",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "binance.io",
+"expected": "binance.io"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.clinicafelipefisio.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "striped.io",
+"expected": "striped.io"
+},
+{
+"mode": "registrable",
+"candidate": "acme.co.uk.example.net",
+"expected": "example.net"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.feedingamerica.org",
+"expected": "feedingamerica.org"
+},
+{
+"mode": "registrable",
+"candidate": "https://finanzasclaras.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "amazon-payments.uk",
+"expected": "amazon-payments.uk"
+},
+{
+"mode": "registrable",
+"candidate": "median.com",
+"expected": "median.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/company/farfetch",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "apply.com",
+"expected": "apply.com"
+},
+{
+"mode": "registrable",
+"candidate": "advisa.se",
+"expected": "advisa.se"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/trabajos_online_rrhh_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "gogle.com",
+"expected": "gogle.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.xiaohongshu.com/user/profile/example4",
+"expected": "xiaohongshu.com"
+},
+{
+"mode": "registrable",
+"candidate": "t.me/chicas_disponibles_vip_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "pacmen.io",
+"expected": "pacmen.io"
 },
 {
 "mode": "registrable",
@@ -63764,8 +62143,673 @@
 },
 {
 "mode": "registrable",
-"candidate": "R$50.000",
+"candidate": "https://www.cnmv.es",
+"expected": "cnmv.es"
+},
+{
+"mode": "registrable",
+"candidate": "https://prodoctorov.ru/example2",
+"expected": "prodoctorov.ru"
+},
+{
+"mode": "registrable",
+"candidate": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
 "expected": null
+},
+{
+"mode": "registrable",
+"candidate": "wisely.com",
+"expected": "wisely.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://invest.example.com/ref/jessica",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "spotify.com",
+"expected": "spotify.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/anna_fin_free_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/oliviagrantdemo",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "secure.paypal.com.login.example.net",
+"expected": "example.net"
+},
+{
+"mode": "registrable",
+"candidate": "HTTP://PAYPAL.COM.EVIL.EXAMPLE:8080/x",
+"expected": "evil.example"
+},
+{
+"mode": "registrable",
+"candidate": "$3.200",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "https://wa.me/19155550121",
+"expected": "wa.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://linktr.ee/sofi_cereza_x_demo",
+"expected": "linktr.ee"
+},
+{
+"mode": "registrable",
+"candidate": "https://ethglobal.com/showcase/example",
+"expected": "ethglobal.com"
+},
+{
+"mode": "registrable",
+"candidate": "telegraph.co.uk",
+"expected": "telegraph.co.uk"
+},
+{
+"mode": "registrable",
+"candidate": "t.me/criptonavidad_premio_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "уandex.ru",
+"expected": "уandex.ru"
+},
+{
+"mode": "registrable",
+"candidate": "https://ton-airdrop-claim.example.net",
+"expected": "example.net"
+},
+{
+"mode": "registrable",
+"candidate": "paypal24.com",
+"expected": "paypal24.com"
+},
+{
+"mode": "registrable",
+"candidate": "jobs.eu.acme.co.uk",
+"expected": "acme.co.uk"
+},
+{
+"mode": "registrable",
+"candidate": "https://trabaja.restauranteselmuelle.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://valentinarios.example.com/book",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "mісrоsoft.com",
+"expected": "mісrоsoft.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.youtube.com/@trioforropedemo",
+"expected": "youtube.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.bbva.com/es/careers/",
+"expected": "bbva.com"
+},
+{
+"mode": "registrable",
+"candidate": "paypal.cm",
+"expected": "paypal.cm"
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/thiagonunesdemo",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "paypa1.com",
+"expected": "paypa1.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/trampo_online_rh_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://live.example.com/agua",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://carreiras.ifood.com.br",
+"expected": "ifood.com.br"
+},
+{
+"mode": "registrable",
+"candidate": "login-paypal.com",
+"expected": "login-paypal.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://help.xingqiao-wallet.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "go-ogle.com",
+"expected": "go-ogle.com"
+},
+{
+"mode": "registrable",
+"candidate": "example.org",
+"expected": "example.org"
+},
+{
+"mode": "registrable",
+"candidate": "delta.net",
+"expected": "delta.net"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.instagram.com/lucasandradedemo.foto",
+"expected": "instagram.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.instagram.com/profmarcia_alfabetiza_demo",
+"expected": "instagram.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://acme.com@evil.example/",
+"expected": "evil.example"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/lena-ivanova-ta-demo",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "acme.cm",
+"expected": "acme.cm"
+},
+{
+"mode": "registrable",
+"candidate": "https://btc-sorteo.example.net",
+"expected": "example.net"
+},
+{
+"mode": "registrable",
+"candidate": "例子.com",
+"expected": "例子.com"
+},
+{
+"mode": "registrable",
+"candidate": "telegram-premium-gift.com",
+"expected": "telegram-premium-gift.com"
+},
+{
+"mode": "registrable",
+"candidate": "t.me/sinaisviptraderdemo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "𝟭.𝟮𝟬𝟬",
+"expected": "𝟭.𝟮𝟬𝟬"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/mironov_bonds_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "пpимер.рф",
+"expected": "пpимер.рф"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.graceokaforphoto.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/oksana_love_tr_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/fans_boost_cn_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/mirajdemo",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "acme.fr",
+"expected": "acme.fr"
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/mquirogademo",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "acme.github.io",
+"expected": "acme.github.io"
+},
+{
+"mode": "registrable",
+"candidate": "15.000",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/ninabrooksdemo",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "xn--bcher-kva.de",
+"expected": "bücher.de"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.bloomandstem.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://ethlatam.org",
+"expected": "ethlatam.org"
+},
+{
+"mode": "registrable",
+"candidate": "deltaco.se",
+"expected": "deltaco.se"
+},
+{
+"mode": "registrable",
+"candidate": "burn.com",
+"expected": "burn.com"
+},
+{
+"mode": "registrable",
+"candidate": "blog.example.net",
+"expected": "example.net"
+},
+{
+"mode": "registrable",
+"candidate": "paypal.co",
+"expected": "paypal.co"
+},
+{
+"mode": "registrable",
+"candidate": "https://bit.ly/dca-enroll-demo",
+"expected": "bit.ly"
+},
+{
+"mode": "registrable",
+"candidate": "microsoft.com.security-alert.co",
+"expected": "security-alert.co"
+},
+{
+"mode": "registrable",
+"candidate": "acme.co.uk.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.xiaohongshu.com/user/profile/example2",
+"expected": "xiaohongshu.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://carreiras.vertice.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/tomasaguirredemo",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/wulei-growth-demo",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://marcelotavares.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/udvoenie_deposit_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "example-careers.com",
+"expected": "example-careers.com"
+},
+{
+"mode": "registrable",
+"candidate": "youtu.be",
+"expected": "youtu.be"
+},
+{
+"mode": "registrable",
+"candidate": "https://olgasbakery.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "delta-faucet.com",
+"expected": "delta-faucet.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.goofish.com/item?id=example",
+"expected": "goofish.com"
+},
+{
+"mode": "registrable",
+"candidate": "email.com",
+"expected": "email.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://benhartley-massage.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "xn--pypal-4ve.com",
+"expected": "pаypal.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://ajie-security.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/company/bbva",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "wa.me/17865550112",
+"expected": "wa.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/laespigamenudemo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://ayuda.monederoandes.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/liuyang-dev-demo",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://vk.com/masha_draws_demo",
+"expected": "vk.com"
+},
+{
+"mode": "registrable",
+"candidate": "angel.com",
+"expected": "angel.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://butie-lingqu.example.org",
+"expected": "example.org"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/lei-wang-recruiter-demo",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/company/nubank",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "beta.com",
+"expected": "beta.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://spa-berezka.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/mama_freelance_notes_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/kevinhuangdemo",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://jobs.bytedance.com",
+"expected": "bytedance.com"
+},
+{
+"mode": "registrable",
+"candidate": "paypa1.com.evil.example",
+"expected": "evil.example"
+},
+{
+"mode": "registrable",
+"candidate": "中国.cn",
+"expected": "中国.cn"
+},
+{
+"mode": "registrable",
+"candidate": "ACME.COM.",
+"expected": "acme.com"
+},
+{
+"mode": "registrable",
+"candidate": "g.r.a.t.i.s",
+"expected": "i.s"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/hr_amelia_jobs_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "http://acme.com.evil.example/x",
+"expected": "evil.example"
+},
+{
+"mode": "registrable",
+"candidate": "telegrams.org",
+"expected": "telegrams.org"
+},
+{
+"mode": "registrable",
+"candidate": "durov.com",
+"expected": "durov.com"
+},
+{
+"mode": "registrable",
+"candidate": "codebase.com",
+"expected": "codebase.com"
+},
+{
+"mode": "registrable",
+"candidate": "paypal.com.br",
+"expected": "paypal.com.br"
+},
+{
+"mode": "registrable",
+"candidate": "0.01",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "https://xiaozhou-yunying.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://kmorozov.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://nlebedev.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "HTTPS://Example.ORG:443/x?y#z",
+"expected": "example.org"
+},
+{
+"mode": "registrable",
+"candidate": "https://kovaleva-fin.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "chaser.io",
+"expected": "chaser.io"
+},
+{
+"mode": "registrable",
+"candidate": "https://weibo.com/u/example",
+"expected": "weibo.com"
+},
+{
+"mode": "registrable",
+"candidate": "motion.so",
+"expected": "motion.so"
+},
+{
+"mode": "registrable",
+"candidate": "https://linktr.ee/rocio_entrena_demo",
+"expected": "linktr.ee"
+},
+{
+"mode": "registrable",
+"candidate": "https://kensato.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://grishinphoto.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "paypal-account-update.com",
+"expected": "paypal-account-update.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://sorokina-nalog.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/kenji-builds-example",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "amazon.de",
+"expected": "amazon.de"
+},
+{
+"mode": "registrable",
+"candidate": "grapple.com",
+"expected": "grapple.com"
+},
+{
+"mode": "registrable",
+"candidate": "binance.com.ru",
+"expected": "binance.com.ru"
+},
+{
+"mode": "registrable",
+"candidate": "$2.3M",
+"expected": "$2.3m"
+},
+{
+"mode": "registrable",
+"candidate": "https://solx-reclamo.example",
+"expected": "solx-reclamo.example"
+},
+{
+"mode": "registrable",
+"candidate": "otherwise.org",
+"expected": "otherwise.org"
+},
+{
+"mode": "registrable",
+"candidate": "https://huanqiu-capital-invest.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://jobs.logistics.example.com/reno",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "t.me/fr33_btc_cn_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://rosastamales.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://ajuda.carteiraipe.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "telegrma.org",
+"expected": "telegrma.org"
 },
 {
 "mode": "registrable",
@@ -63774,12 +62818,547 @@
 },
 {
 "mode": "registrable",
-"candidate": "b1nance.io",
-"expected": "b1nance.io"
+"candidate": "ВILL",
+"expected": null
 },
 {
 "mode": "registrable",
-"candidate": "https://trabaja.restauranteselmuelle.example.com",
+"candidate": "mediums.io",
+"expected": "mediums.io"
+},
+{
+"mode": "registrable",
+"candidate": "R$1.000",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "https://www.jardimsecreto.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://linktr.example/kayla_vip_demo",
+"expected": "linktr.example"
+},
+{
+"mode": "registrable",
+"candidate": "acme.jobs",
+"expected": "acme.jobs"
+},
+{
+"mode": "registrable",
+"candidate": "paypal。com。evil。example",
+"expected": "evil.example"
+},
+{
+"mode": "registrable",
+"candidate": "https://help.polus-wallet.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "转0.1个ETH返0.2个，限时翻倍回馈",
+"expected": "1个eth返0.2个，限时翻倍回馈"
+},
+{
+"mode": "registrable",
+"candidate": "paypal.co.uk",
+"expected": "paypal.co.uk"
+},
+{
+"mode": "registrable",
+"candidate": "https://vyplaty-fond.example.org",
+"expected": "example.org"
+},
+{
+"mode": "registrable",
+"candidate": "amazon.co.uk.orders.info",
+"expected": "orders.info"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.amazon.com/hz/wishlist/ls/EXAMPLE",
+"expected": "amazon.com"
+},
+{
+"mode": "registrable",
+"candidate": "visalia.org",
+"expected": "visalia.org"
+},
+{
+"mode": "registrable",
+"candidate": "1.000",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "metallica.com",
+"expected": "metallica.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/fin_bez_paniki_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "microsooft.com",
+"expected": "microsooft.com"
+},
+{
+"mode": "registrable",
+"candidate": "recupera-fondos.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "$1.000",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "https://www.zhihu.com/people/example2",
+"expected": "zhihu.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://vk.com/ilya_photo_spb_demo",
+"expected": "vk.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://careers.tencent.com",
+"expected": "tencent.com"
+},
+{
+"mode": "registrable",
+"candidate": "acmeist.org",
+"expected": "acmeist.org"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/free_usdt_airdrop_cn_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "modern.com",
+"expected": "modern.com"
+},
+{
+"mode": "registrable",
+"candidate": "example.co.uk",
+"expected": "example.co.uk"
+},
+{
+"mode": "registrable",
+"candidate": "https://vk.com/vtornik_band_demo",
+"expected": "vk.com"
+},
+{
+"mode": "registrable",
+"candidate": "pavel-durov.com",
+"expected": "pavel-durov.com"
+},
+{
+"mode": "registrable",
+"candidate": "hh.ru",
+"expected": "hh.ru"
+},
+{
+"mode": "registrable",
+"candidate": "bücher-shop.de",
+"expected": "bücher-shop.de"
+},
+{
+"mode": "registrable",
+"candidate": "https://bit.ly/resgate-premio-demo",
+"expected": "bit.ly"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/fr33_btc_dr0p_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://vagas-canada.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://mirror.xyz/oliviademo",
+"expected": "mirror.xyz"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.facebook.com/hermanoscruzmariachidemo",
+"expected": "facebook.com"
+},
+{
+"mode": "registrable",
+"candidate": "amazon.jobs",
+"expected": "amazon.jobs"
+},
+{
+"mode": "registrable",
+"candidate": "zoomer.com",
+"expected": "zoomer.com"
+},
+{
+"mode": "registrable",
+"candidate": "@",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "https://soldemalaga.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "acmecareers.org",
+"expected": "acmecareers.org"
+},
+{
+"mode": "registrable",
+"candidate": "fb.com",
+"expected": "fb.com"
+},
+{
+"mode": "registrable",
+"candidate": "goggle.com",
+"expected": "goggle.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://kongtou-lingqu.example",
+"expected": "kongtou-lingqu.example"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.leeds.ac.uk",
+"expected": "leeds.ac.uk"
+},
+{
+"mode": "registrable",
+"candidate": "paypalsupport.net",
+"expected": "paypalsupport.net"
+},
+{
+"mode": "registrable",
+"candidate": "https://wa.me/79705550123",
+"expected": "wa.me"
+},
+{
+"mode": "registrable",
+"candidate": "dr.xudemo.diary。",
+"expected": "xudemo.diary"
+},
+{
+"mode": "registrable",
+"candidate": "b.i.t.c.o.i.n",
+"expected": "i.n"
+},
+{
+"mode": "registrable",
+"candidate": "$40.000",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/pedrohalvesdemo",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://imanibrooks.example.com/portfolio",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://wa.me/5529955550101",
+"expected": "wa.me"
+},
+{
+"mode": "registrable",
+"candidate": "looking.com",
+"expected": "looking.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://wa.me/447700900311",
+"expected": "wa.me"
+},
+{
+"mode": "registrable",
+"candidate": "0.02",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "...",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "rabota-evropa.example",
+"expected": "rabota-evropa.example"
+},
+{
+"mode": "registrable",
+"candidate": "https://linktr.ee/gabi_cereja_x_demo",
+"expected": "linktr.ee"
+},
+{
+"mode": "registrable",
+"candidate": "arnazon.co.uk",
+"expected": "arnazon.co.uk"
+},
+{
+"mode": "registrable",
+"candidate": "https://bnb-recompensas-br.example.org",
+"expected": "example.org"
+},
+{
+"mode": "registrable",
+"candidate": "R$3.000",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "https://www.instagram.com/seul_restaurante_demo",
+"expected": "instagram.com"
+},
+{
+"mode": "registrable",
+"candidate": "googel.com",
+"expected": "googel.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://bit.ly/andres-vip-demo",
+"expected": "bit.ly"
+},
+{
+"mode": "registrable",
+"candidate": "https://recupera-fundos.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://nubank.com.br/carreiras",
+"expected": "nubank.com.br"
+},
+{
+"mode": "registrable",
+"candidate": "https://jardimzen.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://shop.example.taobao.com/orange",
+"expected": "taobao.com"
+},
+{
+"mode": "registrable",
+"candidate": "signals.com",
+"expected": "signals.com"
+},
+{
+"mode": "registrable",
+"candidate": "palpay.com",
+"expected": "palpay.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.instagram.com/camicocina_demo",
+"expected": "instagram.com"
+},
+{
+"mode": "registrable",
+"candidate": "xn--paypl-6qa.com",
+"expected": "paypâl.com"
+},
+{
+"mode": "registrable",
+"candidate": "EE.UU",
+"expected": "ee.uu"
+},
+{
+"mode": "registrable",
+"candidate": "gоoglе.com",
+"expected": "gоoglе.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.youtube.com/@juliareceitasdemo",
+"expected": "youtube.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.idealista.com",
+"expected": "idealista.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/sunhao-audit-demo",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "ninademo.privshows",
+"expected": "ninademo.privshows"
+},
+{
+"mode": "registrable",
+"candidate": "返0.02",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/svetlana_realty_nsk_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "googol.org",
+"expected": "googol.org"
+},
+{
+"mode": "registrable",
+"candidate": "https://graceliuhomes.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "telegram.com",
+"expected": "telegram.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/dimitrispapadopoulosdemo",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "t.me/senalesvipfxdemo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "acme.de",
+"expected": "acme.de"
+},
+{
+"mode": "registrable",
+"candidate": "johnsmith-demo.net",
+"expected": "johnsmith-demo.net"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/grace-zhou-ta-demo",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "$2.000",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "gmail.com",
+"expected": "gmail.com"
+},
+{
+"mode": "registrable",
+"candidate": "mail.example.org",
+"expected": "example.org"
+},
+{
+"mode": "registrable",
+"candidate": "https://sol-airdrop-claim.example.org",
+"expected": "example.org"
+},
+{
+"mode": "registrable",
+"candidate": "tеlegrаm.org",
+"expected": "tеlegrаm.org"
+},
+{
+"mode": "registrable",
+"candidate": "https://alinesocial.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "microsoft.com.evil.github.io",
+"expected": "evil.github.io"
+},
+{
+"mode": "registrable",
+"candidate": "5.000",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/company/gitlab-com",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "paypal.com.evil.example.",
+"expected": "evil.example"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/k-egorov-demo",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "faceit.com",
+"expected": "faceit.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.goofish.com/item?id=example2",
+"expected": "goofish.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://bnb-rewards.example.org",
+"expected": "example.org"
+},
+{
+"mode": "registrable",
+"candidate": "empleo-europa.example",
+"expected": "empleo-europa.example"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.tiktok.com/@nathnacozinhademo",
+"expected": "tiktok.com"
+},
+{
+"mode": "registrable",
+"candidate": "ﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺﷺ",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/rachelkim-talent-demo",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://eth-duplica.example.com",
 "expected": "example.com"
 },
 {
@@ -63789,113 +63368,38 @@
 },
 {
 "mode": "registrable",
-"candidate": "acmecorp.com",
-"expected": "acmecorp.com"
+"candidate": "аmаzоn.co.uk",
+"expected": "аmаzоn.co.uk"
 },
 {
 "mode": "registrable",
-"candidate": "slacker.com",
-"expected": "slacker.com"
+"candidate": "apple.stackexchange.com",
+"expected": "stackexchange.com"
 },
 {
 "mode": "registrable",
-"candidate": "fundsback.example.com",
-"expected": "example.com"
+"candidate": "bit.ly/andres-vip-demo",
+"expected": "bit.ly"
 },
 {
 "mode": "registrable",
-"candidate": "https://linktr.ee/coachtasha_fit_demo",
-"expected": "linktr.ee"
-},
-{
-"mode": "registrable",
-"candidate": "https://leokimphoto.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "acme.cm",
-"expected": "acme.cm"
-},
-{
-"mode": "registrable",
-"candidate": "shopify.dev",
-"expected": "shopify.dev"
-},
-{
-"mode": "registrable",
-"candidate": "googleapis.com",
+"candidate": "localhost",
 "expected": null
 },
 {
 "mode": "registrable",
-"candidate": "https://www.instagram.com/nathnacozinhademo",
-"expected": "instagram.com"
-},
-{
-"mode": "registrable",
-"candidate": "XN--PYPAL-4VE.COM",
-"expected": "pаypal.com"
-},
-{
-"mode": "registrable",
-"candidate": "gοοgle.com",
-"expected": "gοοgle.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/garotas_disponiveis_vip_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://rabota.logist-park.example.com",
+"candidate": "https://www.diegosalazarfoto.example.com",
 "expected": "example.com"
 },
 {
 "mode": "registrable",
-"candidate": "https://shop.example.com/xiaoyang",
+"candidate": "jobs.acme.careers-portal.io",
+"expected": "careers-portal.io"
+},
+{
+"mode": "registrable",
+"candidate": "https://career.severnye-sistemy.example.com",
 "expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "例子.中国",
-"expected": "例子.中国"
-},
-{
-"mode": "registrable",
-"candidate": "paypa1.com",
-"expected": "paypa1.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://nadiasocials.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "acmegroup.com",
-"expected": "acmegroup.com"
-},
-{
-"mode": "registrable",
-"candidate": "ACME.COM.",
-"expected": "acme.com"
-},
-{
-"mode": "registrable",
-"candidate": "micosoft.com",
-"expected": "micosoft.com"
-},
-{
-"mode": "registrable",
-"candidate": "acme-login.net",
-"expected": "acme-login.net"
-},
-{
-"mode": "registrable",
-"candidate": "https://bit.ly/claim-prize-now-demo",
-"expected": "bit.ly"
 },
 {
 "mode": "registrable",
@@ -63904,108 +63408,188 @@
 },
 {
 "mode": "registrable",
-"candidate": "paypal。com。evil。io",
-"expected": "evil.io"
+"candidate": "visage.com",
+"expected": "visage.com"
 },
 {
 "mode": "registrable",
-"candidate": "https://t.me/fr33_btc_dr0p_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.nmlsconsumeraccess.org",
-"expected": "nmlsconsumeraccess.org"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.instagram.com/rosiesbakery_nyc_demo",
-"expected": "instagram.com"
-},
-{
-"mode": "registrable",
-"candidate": "telegram.com",
-"expected": "telegram.com"
-},
-{
-"mode": "registrable",
-"candidate": "acme.com.jobs-apply.net",
-"expected": "jobs-apply.net"
-},
-{
-"mode": "registrable",
-"candidate": "dessert.com",
-"expected": "dessert.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://fundsback.example.com",
+"candidate": "https://twitch.example.com/kotgamesdemo",
 "expected": "example.com"
 },
 {
 "mode": "registrable",
-"candidate": "https://wa.me/447700900151",
-"expected": "wa.me"
+"candidate": "https://paypal.com@evil.example/login",
+"expected": "evil.example"
 },
 {
 "mode": "registrable",
-"candidate": "https://github.com/jthorntondemo",
-"expected": "github.com"
-},
-{
-"mode": "registrable",
-"candidate": "http://a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.com",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "t.me/tarefas_pagas_hoje_demo",
+"candidate": "https://t.me/verified_akk_store_demo",
 "expected": "t.me"
 },
 {
 "mode": "registrable",
-"candidate": "aged-accs.example.com",
+"candidate": "https://sofia-bookings.example.com",
 "expected": "example.com"
 },
 {
 "mode": "registrable",
-"candidate": "palpay.com",
-"expected": "palpay.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://codeforces.com/profile/example",
-"expected": "codeforces.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.tiktok.com/@bencarter_pt_demo",
+"candidate": "https://www.tiktok.com/@camicocina_demo",
 "expected": "tiktok.com"
 },
 {
 "mode": "registrable",
-"candidate": "https://www.linkedin.com/in/ravikumardemo",
+"candidate": "https://lichess.org/@/example",
+"expected": "lichess.org"
+},
+{
+"mode": "registrable",
+"candidate": "gitlab.com",
+"expected": "gitlab.com"
+},
+{
+"mode": "registrable",
+"candidate": "paypa1-login.com",
+"expected": "paypa1-login.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://wa.me/79705550178",
+"expected": "wa.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/lucas-ferraz-example",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "telegram.org.ru",
+"expected": "telegram.org.ru"
+},
+{
+"mode": "registrable",
+"candidate": "google.com.hk",
+"expected": "google.com.hk"
+},
+{
+"mode": "registrable",
+"candidate": "https://isadoraramos.example.com/book",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://lardascriancas.example.org",
+"expected": "example.org"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.douyin.com/user/example2",
+"expected": "douyin.com"
+},
+{
+"mode": "registrable",
+"candidate": "bit.ly/reclama-premio-demo",
+"expected": "bit.ly"
+},
+{
+"mode": "registrable",
+"candidate": "ubertas.org",
+"expected": "ubertas.org"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/remotejobs4u_hr_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "appleton.org",
+"expected": "appleton.org"
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/jordanellisdemo",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://space.bilibili.com/example11",
+"expected": "bilibili.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://live.bilibili.com/example",
+"expected": "bilibili.com"
+},
+{
+"mode": "registrable",
+"candidate": "acme-hr.net",
+"expected": "acme-hr.net"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/criptonatal_premio_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/pabloortegademo",
 "expected": "linkedin.com"
 },
 {
 "mode": "registrable",
-"candidate": "gmail.com",
-"expected": "gmail.com"
+"candidate": "https://www.etsy.com/shop/TallerAlbaDemo",
+"expected": "etsy.com"
 },
 {
 "mode": "registrable",
-"candidate": "mariagarcia.com",
-"expected": "mariagarcia.com"
+"candidate": "microsoftie.blog",
+"expected": "microsoftie.blog"
 },
 {
 "mode": "registrable",
-"candidate": "https://vk.com/alena_cooks_demo",
-"expected": "vk.com"
+"candidate": "https://invest-kapital-group.example.com/start",
+"expected": "example.com"
 },
 {
 "mode": "registrable",
-"candidate": "https://www.shopify.com/careers",
-"expected": "shopify.com"
+"candidate": "telegram-airdrop.org",
+"expected": "telegram-airdrop.org"
+},
+{
+"mode": "registrable",
+"candidate": "my-telegram.org",
+"expected": "my-telegram.org"
+},
+{
+"mode": "registrable",
+"candidate": "https://mari-packs.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/taskpro_earn_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "sub.example.com.au",
+"expected": "example.com.au"
+},
+{
+"mode": "registrable",
+"candidate": "acme",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "https://www.vinted.es/member/example",
+"expected": "vinted.es"
+},
+{
+"mode": "registrable",
+"candidate": "wikileaks.org",
+"expected": "wikileaks.org"
 },
 {
 "mode": "registrable",
@@ -64014,58 +63598,33 @@
 },
 {
 "mode": "registrable",
-"candidate": "15.000",
-"expected": null
+"candidate": "airbus.com",
+"expected": "airbus.com"
 },
 {
 "mode": "registrable",
-"candidate": "googol.org",
-"expected": "googol.org"
+"candidate": "https://github.com/alexchen-eth-demo",
+"expected": "github.com"
 },
 {
 "mode": "registrable",
-"candidate": "visalia.org",
-"expected": "visalia.org"
+"candidate": "wa.me",
+"expected": "wa.me"
 },
 {
 "mode": "registrable",
-"candidate": "https://carlamota-fisio.example.com",
-"expected": "example.com"
+"candidate": "targeting.io",
+"expected": "targeting.io"
 },
 {
 "mode": "registrable",
-"candidate": "paypal.com.evil.io.",
-"expected": "evil.io"
+"candidate": "sky.de",
+"expected": "sky.de"
 },
 {
 "mode": "registrable",
-"candidate": "sol-airdrop-claim.example.org",
-"expected": "example.org"
-},
-{
-"mode": "registrable",
-"candidate": "b1nance.com",
-"expected": "b1nance.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.avito.ru/spb/velosipedy/example",
-"expected": "avito.ru"
-},
-{
-"mode": "registrable",
-"candidate": "example.com/acme.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "0.01",
-"expected": null
-},
-{
-"mode": "registrable",
-"candidate": "pavel-durov.com",
-"expected": "pavel-durov.com"
+"candidate": "https://www.shopify.com/careers",
+"expected": "shopify.com"
 },
 {
 "mode": "registrable",
@@ -64074,52 +63633,247 @@
 },
 {
 "mode": "registrable",
-"candidate": "https://t.me/udvoenie_deposit_demo",
+"candidate": "t.me/mikefx_signals_demo",
 "expected": "t.me"
 },
 {
 "mode": "registrable",
-"candidate": "acme.co",
-"expected": "acme.co"
+"candidate": "mypaypal.org",
+"expected": "mypaypal.org"
 },
 {
 "mode": "registrable",
-"candidate": "https://www.youtube.com/@trioforropedemo",
-"expected": "youtube.com"
+"candidate": "binancefan.club",
+"expected": "binancefan.club"
 },
 {
 "mode": "registrable",
-"candidate": "ВILL",
-"expected": null
+"candidate": "sol-airdrop-claim.example.org",
+"expected": "example.org"
 },
 {
 "mode": "registrable",
-"candidate": "amaz0n.co.uk",
-"expected": "amaz0n.co.uk"
-},
-{
-"mode": "registrable",
-"candidate": "https://ajie-security.example.com",
+"candidate": "https://nicovera.example.com",
 "expected": "example.com"
 },
 {
 "mode": "registrable",
-"candidate": "https://ayuda.monederoandes.example.com",
-"expected": "example.com"
+"candidate": "paypal.evil.example",
+"expected": "evil.example"
 },
 {
 "mode": "registrable",
-"candidate": "https://www.youtube.com/@juliareceitasdemo",
-"expected": "youtube.com"
+"candidate": "https://www.etsy.com/shop/HanaSatoCeramicsDemo",
+"expected": "etsy.com"
 },
 {
 "mode": "registrable",
-"candidate": "https://www.xiaohongshu.com/user/profile/example7",
+"candidate": "https://shop.acme.com/cart",
+"expected": "acme.com"
+},
+{
+"mode": "registrable",
+"candidate": "b1nance.com",
+"expected": "b1nance.com"
+},
+{
+"mode": "registrable",
+"candidate": "purchase.com",
+"expected": "purchase.com"
+},
+{
+"mode": "registrable",
+"candidate": "paypal-com.net",
+"expected": "paypal-com.net"
+},
+{
+"mode": "registrable",
+"candidate": "web.de",
+"expected": "web.de"
+},
+{
+"mode": "registrable",
+"candidate": "g0ogle-support.com",
+"expected": "g0ogle-support.com"
+},
+{
+"mode": "registrable",
+"candidate": "ikerdemo.amarre",
+"expected": "ikerdemo.amarre"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.xiaohongshu.com/user/profile/example",
 "expected": "xiaohongshu.com"
 },
 {
 "mode": "registrable",
+"candidate": "corner.com",
+"expected": "corner.com"
+},
+{
+"mode": "registrable",
+"candidate": "amara.in.thedemo.field",
+"expected": "thedemo.field"
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/mati-correa-example",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "bookings.com",
+"expected": "bookings.com"
+},
+{
+"mode": "registrable",
+"candidate": "applebees.com",
+"expected": "applebees.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/viniciusteixeirademo",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "b́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́inance",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "acme.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://fisiojaviermolina.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "expresso-log.example",
+"expected": "expresso-log.example"
+},
+{
+"mode": "registrable",
+"candidate": "https://ethsamba.org",
+"expected": "ethsamba.org"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/alena_cooks_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://antimoshennik.example.org",
+"expected": "example.org"
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/pedrohalvesdemo",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/private_girls_room_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://zhaopin.haoliansuo.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://bit.ly/academia-emprego-demo",
+"expected": "bit.ly"
+},
+{
+"mode": "registrable",
 "candidate": "https://zhoumin-licai.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/+AbCdDemoSignal01",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://linktr.ee/juniperdrawsdemo",
+"expected": "linktr.ee"
+},
+{
+"mode": "registrable",
+"candidate": "binance.us",
+"expected": "binance.us"
+},
+{
+"mode": "registrable",
+"candidate": "$1.200",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "black.com",
+"expected": "black.com"
+},
+{
+"mode": "registrable",
+"candidate": "telegram.org.evil.example",
+"expected": "evil.example"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/marcus_pipsdaily_vip_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://nevskydom.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.zhihu.com/people/example",
+"expected": "zhihu.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/free_usdt_drop_demo_bot",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "yandex-login.ru",
+"expected": "yandex-login.ru"
+},
+{
+"mode": "registrable",
+"candidate": "https://eth-x2-event.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://airdrop-resgate.example.org",
+"expected": "example.org"
+},
+{
+"mode": "registrable",
+"candidate": "smith-demo.com",
+"expected": "smith-demo.com"
+},
+{
+"mode": "registrable",
+"candidate": "airdrop-resgate.example.org",
+"expected": "example.org"
+},
+{
+"mode": "registrable",
+"candidate": "https://marina-smm.example.com",
 "expected": "example.com"
 },
 {
@@ -64129,118 +63883,33 @@
 },
 {
 "mode": "registrable",
-"candidate": "https://github.com/dmitry-orlov-example",
+"candidate": "https://t.me/virt_priv_room_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "macmeyer-demo.com",
+"expected": "macmeyer-demo.com"
+},
+{
+"mode": "registrable",
+"candidate": "paypal-login.web.app",
+"expected": "paypal-login.web.app"
+},
+{
+"mode": "registrable",
+"candidate": "googleapis.com",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/vikagusevademo",
 "expected": "github.com"
 },
 {
 "mode": "registrable",
-"candidate": "paypal.example.net",
-"expected": "example.net"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.linkedin.com/in/marcusoneill-recruit-demo",
-"expected": "linkedin.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.bbva.com/es/careers/",
-"expected": "bbva.com"
-},
-{
-"mode": "registrable",
-"candidate": "purchase.com",
-"expected": "purchase.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://linktr.ee/mia_xo_private_demo",
-"expected": "linktr.ee"
-},
-{
-"mode": "registrable",
-"candidate": "t.me/apex_vip_room_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "t.me/tiktok_accs_shop_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://eth-double-event.example.org",
-"expected": "example.org"
-},
-{
-"mode": "registrable",
-"candidate": "codebase.com",
-"expected": "codebase.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.patreon.com/marissabakesdemo",
-"expected": "patreon.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.trancpa.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://omar-secure.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "careers.acme.com",
-"expected": "acme.com"
-},
-{
-"mode": "registrable",
-"candidate": "wa.me/17865550112",
-"expected": "wa.me"
-},
-{
-"mode": "registrable",
-"candidate": "amazonaws.com",
-"expected": "amazonaws.com"
-},
-{
-"mode": "registrable",
-"candidate": "acme-talent-portal.com",
-"expected": "acme-talent-portal.com"
-},
-{
-"mode": "registrable",
-"candidate": "macmeyer.com",
-"expected": "macmeyer.com"
-},
-{
-"mode": "registrable",
-"candidate": "micro-soft.com",
-"expected": "micro-soft.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://t.me/fans_boost_cn_demo",
-"expected": "t.me"
-},
-{
-"mode": "registrable",
-"candidate": "https://kevinhuang.example.com",
-"expected": "example.com"
-},
-{
-"mode": "registrable",
-"candidate": "black.com",
-"expected": "black.com"
-},
-{
-"mode": "registrable",
-"candidate": "https://www.instagram.com/ken_sato_photo_demo",
-"expected": "instagram.com"
+"candidate": "bіnаnce.com",
+"expected": "bіnаnce.com"
 },
 {
 "mode": "registrable",
@@ -64249,53 +63918,238 @@
 },
 {
 "mode": "registrable",
-"candidate": "ample.com",
-"expected": "ample.com"
+"candidate": "strip.com",
+"expected": "strip.com"
 },
 {
 "mode": "registrable",
-"candidate": "https://github.com/lv-ta-demo/blockchain-course",
-"expected": "github.com"
+"candidate": "https://oakridgepta.example.org",
+"expected": "example.org"
 },
 {
 "mode": "registrable",
-"candidate": "https://linktr.ee/gabi_cereja_x_demo",
-"expected": "linktr.ee"
+"candidate": "wa.me/447700900123",
+"expected": "wa.me"
 },
 {
 "mode": "registrable",
-"candidate": "https://t.me/venda_seguidores_br_demo",
+"candidate": "mike.com",
+"expected": "mike.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://hashpower-pool.example.net",
+"expected": "example.net"
+},
+{
+"mode": "registrable",
+"candidate": "acme.com.evil.example",
+"expected": "evil.example"
+},
+{
+"mode": "registrable",
+"candidate": "ajie.atdemo.sea，都是海上日落。",
+"expected": "atdemo.sea，都是海上日落"
+},
+{
+"mode": "registrable",
+"candidate": "google-login.com",
+"expected": "google-login.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.twitch.tv/dimaplaysdemo",
+"expected": "twitch.tv"
+},
+{
+"mode": "registrable",
+"candidate": "paypal.com.co",
+"expected": "paypal.com.co"
+},
+{
+"mode": "registrable",
+"candidate": "https://paypa1.com/signin?country=us",
+"expected": "paypa1.com"
+},
+{
+"mode": "registrable",
+"candidate": "gooogle.com",
+"expected": "gooogle.com"
+},
+{
+"mode": "registrable",
+"candidate": "binance.com.wallet-connect.app",
+"expected": "wallet-connect.app"
+},
+{
+"mode": "registrable",
+"candidate": "nytimes.com",
+"expected": "nytimes.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/senalesvipfxdemo",
 "expected": "t.me"
 },
 {
 "mode": "registrable",
-"candidate": "https://www.linkedin.com/company/farfetch",
-"expected": "linkedin.com"
+"candidate": "bit.ly/dan-vip-signals-demo",
+"expected": "bit.ly"
 },
 {
 "mode": "registrable",
-"candidate": "https://www.instagram.com/ilya_photo_spb_demo",
-"expected": "instagram.com"
+"candidate": "https://vozvrat-fond.example.org",
+"expected": "example.org"
 },
 {
 "mode": "registrable",
-"candidate": "https://www.vinted.es/member/example",
-"expected": "vinted.es"
+"candidate": "https://t.me/zhenya_fit_blog_demo",
+"expected": "t.me"
 },
 {
 "mode": "registrable",
-"candidate": "pacmen.io",
-"expected": "pacmen.io"
+"candidate": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+"expected": null
 },
 {
 "mode": "registrable",
-"candidate": "https://github.com/kevinhuangdemo",
+"candidate": "https://t.me/masha_draws_art_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.twitch.tv/xiaolong_plays_demo",
+"expected": "twitch.tv"
+},
+{
+"mode": "registrable",
+"candidate": "acme-talent-portal.com",
+"expected": "acme-talent-portal.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://lumen-resgate.example",
+"expected": "lumen-resgate.example"
+},
+{
+"mode": "registrable",
+"candidate": "rnicrosoft.com",
+"expected": "rnicrosoft.com"
+},
+{
+"mode": "registrable",
+"candidate": "PayPal.Com.Evil.Example",
+"expected": "evil.example"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.zcool.com.cn/u/example",
+"expected": "zcool.com.cn"
+},
+{
+"mode": "registrable",
+"candidate": "luciademo.enterreno",
+"expected": "luciademo.enterreno"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.elo7.com.br/maosdebarrodemo",
+"expected": "elo7.com.br"
+},
+{
+"mode": "registrable",
+"candidate": "binancee.com",
+"expected": "binancee.com"
+},
+{
+"mode": "registrable",
+"candidate": "paypalcom.net",
+"expected": "paypalcom.net"
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/sashanovikovdemo",
 "expected": "github.com"
 },
 {
 "mode": "registrable",
-"candidate": "paypal.co.uk",
-"expected": "paypal.co.uk"
+"candidate": "https://profejavihistoria.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "webtelegram.org",
+"expected": "webtelegram.org"
+},
+{
+"mode": "registrable",
+"candidate": "@@@@@@@@@@",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "https://usdt-gratis.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/sinaisviptraderdemo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "10.0.0.1",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "R$2.000",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "acme.com.jobs-apply.net",
+"expected": "jobs-apply.net"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.twitch.tv/pixelpete_live_demo",
+"expected": "twitch.tv"
+},
+{
+"mode": "registrable",
+"candidate": "R$1.500",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "contabsouza.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "1000粉只要19.9元，下单秒到。",
+"expected": "1000粉只要19.9元，下单秒到"
+},
+{
+"mode": "registrable",
+"candidate": "MT.0098765",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "http://[::1]/acme.com",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "paypal.net",
+"expected": "paypal.net"
+},
+{
+"mode": "registrable",
+"candidate": "mail.example.net",
+"expected": "example.net"
 },
 {
 "mode": "registrable",
@@ -64304,8 +64158,33 @@
 },
 {
 "mode": "registrable",
-"candidate": "https://t.me/laespigamenudemo",
-"expected": "t.me"
+"candidate": "https://www.linkedin.com/in/jonathanweissdemo",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "goolge.com",
+"expected": "goolge.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.linkedin.com/in/gustavopradodemo",
+"expected": "linkedin.com"
+},
+{
+"mode": "registrable",
+"candidate": "niken.jp",
+"expected": "niken.jp"
+},
+{
+"mode": "registrable",
+"candidate": "supportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportsupportbinance",
+"expected": null
+},
+{
+"mode": "registrable",
+"candidate": "https://github.com/nlebedevdemo",
+"expected": "github.com"
 },
 {
 "mode": "registrable",
@@ -64314,23 +64193,173 @@
 },
 {
 "mode": "registrable",
-"candidate": "angel.com",
-"expected": "angel.com"
+"candidate": "ցoogle.com",
+"expected": "ցoogle.com"
 },
 {
 "mode": "registrable",
-"candidate": "https://www.clinicafelipefisio.example.com",
+"candidate": "яндекс.рф",
+"expected": "яндекс.рф"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.ninabrooks.example.com",
 "expected": "example.com"
 },
 {
 "mode": "registrable",
-"candidate": "https://invest.example.com/ref/jessica",
+"candidate": "https://www.lucasandradefoto.example.com",
 "expected": "example.com"
 },
 {
 "mode": "registrable",
-"candidate": "https://www.youtube.com/@marissabakesdemo",
-"expected": "youtube.com"
+"candidate": "https://github.com/vteixeirademo",
+"expected": "github.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/usdt_razdacha_demo_bot",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "viralboost.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "metal.com",
+"expected": "metal.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://vinisouza.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "stripes.com",
+"expected": "stripes.com"
+},
+{
+"mode": "registrable",
+"candidate": "t.me/loja_contas_tiktok_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/loja_contas_tiktok_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "paypal.com.evil.example",
+"expected": "evil.example"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.xiaohongshu.com/user/profile/example9",
+"expected": "xiaohongshu.com"
+},
+{
+"mode": "registrable",
+"candidate": "microsoft.cm",
+"expected": "microsoft.cm"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/tiktok_accs_shop_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "https://www.instagram.com/ilya_photo_spb_demo",
+"expected": "instagram.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://prodoctorov.ru/example",
+"expected": "prodoctorov.ru"
+},
+{
+"mode": "registrable",
+"candidate": "slacker.com",
+"expected": "slacker.com"
+},
+{
+"mode": "registrable",
+"candidate": "discourse.org",
+"expected": "discourse.org"
+},
+{
+"mode": "registrable",
+"candidate": "https://sorteo-elon.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "example.com/acme.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://support.ledgerline.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "amazon-refund.co.uk",
+"expected": "amazon-refund.co.uk"
+},
+{
+"mode": "registrable",
+"candidate": "xn--cme-5cd.com",
+"expected": "аcme.com"
+},
+{
+"mode": "registrable",
+"candidate": "instagram.com",
+"expected": "instagram.com"
+},
+{
+"mode": "registrable",
+"candidate": "https://k-egorov.example.com",
+"expected": "example.com"
+},
+{
+"mode": "registrable",
+"candidate": "telegrarn-login.com",
+"expected": "telegrarn-login.com"
+},
+{
+"mode": "registrable",
+"candidate": "acme-careers.net",
+"expected": "acme-careers.net"
+},
+{
+"mode": "registrable",
+"candidate": "https://t.me/nina_flowers_tula_demo",
+"expected": "t.me"
+},
+{
+"mode": "registrable",
+"candidate": "mailchimp.com",
+"expected": "mailchimp.com"
+},
+{
+"mode": "registrable",
+"candidate": "telegramm.org",
+"expected": "telegramm.org"
+},
+{
+"mode": "registrable",
+"candidate": "mircosoft.com",
+"expected": "mircosoft.com"
+},
+{
+"mode": "registrable",
+"candidate": "coinbase.de",
+"expected": "coinbase.de"
 }
 ]
 }
