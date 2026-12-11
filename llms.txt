@@ -46,7 +46,7 @@ tl.scripts("Pаvel")                               # {'Latin', 'Cyrillic'}
 
 ## Links
 
-- Source: https://github.com/targaxyz/targa-lookalike
+- Source: https://github.com/targaxyz/targa-lookalike-py
 - JavaScript / TypeScript port (same API in camelCase): `npm install targa-lookalike` (https://github.com/targaxyz/targa-lookalike-js)
 - More open-source tools: https://targa.dev/developers
 - PyPI: https://pypi.org/project/targa-lookalike/

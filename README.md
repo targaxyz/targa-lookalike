@@ -2,7 +2,7 @@
 
 [![PyPI](https://img.shields.io/pypi/v/targa-lookalike)](https://pypi.org/project/targa-lookalike/)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](https://pypi.org/project/targa-lookalike/)
-[![Tests](https://github.com/targaxyz/targa-lookalike/actions/workflows/test.yml/badge.svg)](https://github.com/targaxyz/targa-lookalike/actions/workflows/test.yml)
+[![Tests](https://github.com/targaxyz/targa-lookalike-py/actions/workflows/test.yml/badge.svg)](https://github.com/targaxyz/targa-lookalike-py/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 Detect fake admins, copycat usernames and look-alike domains in Python.
