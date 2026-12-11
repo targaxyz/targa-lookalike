@@ -56113,7 +56113,7 @@
 ],
 "options": {},
 "mode": "name",
-"candidate": "Bruno M.",
+"candidate": "Diego M.",
 "expected": null
 },
 {
@@ -56129,7 +56129,7 @@
 ],
 "options": {},
 "mode": "username",
-"candidate": "brunom_embarcado_demo",
+"candidate": "diegom_embarcado_demo",
 "expected": null
 },
 {
@@ -56145,7 +56145,7 @@
 ],
 "options": {},
 "mode": "domain",
-"candidate": "brunodemo.embarcado",
+"candidate": "diegodemo.embarcado",
 "expected": null
 },
 {
@@ -56161,7 +56161,7 @@
 ],
 "options": {},
 "mode": "username",
-"candidate": "@brunodemo.embarcado",
+"candidate": "@diegodemo.embarcado",
 "expected": null
 },
 {
@@ -59968,8 +59968,8 @@
 },
 {
 "mode": "registrable",
-"candidate": "brunodemo.embarcado",
-"expected": "brunodemo.embarcado"
+"candidate": "diegodemo.embarcado",
+"expected": "diegodemo.embarcado"
 },
 {
 "mode": "registrable",
