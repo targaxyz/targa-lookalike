@@ -42,7 +42,7 @@ packages = ["src/targa_lookalike"]
 [tool.hatch.build.targets.sdist]
 include = ["src", "tests", "scripts", "README.md", "CHANGELOG.md", "LICENSE", "LICENSE-UNICODE"]
 # The Unicode normalization test (2.8 MB) stays in the repository only.
-exclude = ["tests/data"]
+exclude = ["tests/data/NormalizationTest.txt"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

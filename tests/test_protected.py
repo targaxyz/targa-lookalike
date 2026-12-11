@@ -159,14 +159,15 @@ def test_decoration_is_not_a_hidden_character():
 
 
 def test_domains_are_judged_by_registrable_domain():
-    lst = Protected(["acme.co.uk", "https://www.example.org/about", "hr@initech.com"])
+    lst = Protected(["acme.co.uk", "https://www.example.org/about", "hr@example.net"])
     assert lst.check_domain("acme.co.uk") is None
     assert lst.check_domain("jobs.eu.acme.co.uk") is None
     assert lst.check_domain("HTTPS://Example.ORG:443/x?y#z") is None
-    assert lst.check_domain("mail.initech.com") is None
+    assert lst.check_domain("mail.example.net") is None
+    assert lst.check_domain("acme.co.uk.example.net") is None  # under a protected domain
     assert summary(lst.check_domain("acme.org.uk")) == ("acme.co.uk", "tld_swap", LOW)
-    assert summary(lst.check_domain("acme.co.uk.example.net")) == ("acme.co.uk", "brand_in_subdomain", HIGH)
-    assert summary(lst.check_domain("initech-careers.com")) == ("hr@initech.com", "combined_domain", MEDIUM)
+    assert summary(lst.check_domain("acme.co.uk.example.com")) == ("acme.co.uk", "brand_in_subdomain", HIGH)
+    assert summary(lst.check_domain("example-careers.com")) == ("https://www.example.org/about", "combined_domain", MEDIUM)
     assert tl.registrable_domain("a.b.test.ck") == "b.test.ck"
     assert tl.registrable_domain("a.www.ck") == "www.ck"
     for text in ["", "acme", "10.0.0.1", "http://[2001:db8::1]/", "a b.com", "...", "@"]:
@@ -252,7 +253,7 @@ def test_empty_and_odd_lists():
 
 
 def _rows(name):
-    return json.loads((HERE / name).read_text(encoding="utf-8"))["pairs"]
+    return json.loads((HERE / "data" / name).read_text(encoding="utf-8"))["pairs"]
 
 
 def _run(row):

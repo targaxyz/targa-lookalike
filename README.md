@@ -148,12 +148,14 @@ where honest strings look the same:
   `LOW`; `MEDIUM` only when the ending is one edit from a protected one
   (".co", ".cm" for ".com").
 
-The replayed corpora: `tests/innocent.json` (499 honest pairs, none gives a
-`MEDIUM` or `HIGH` finding except the few marked `known`) and
-`tests/lookalikes.json` (447 copies, each found with the expected main reason
-except those marked `known`). `tests/parity.json` holds about 4,400 answers
+The replayed corpora come from
+[targa-testdata](https://github.com/targaxyz/targa-testdata), shared by the
+Rust, Python and JavaScript ports: `tests/data/innocent.json` (499 honest
+pairs, none gives a `MEDIUM` or `HIGH` finding except the one marked `known`)
+and `tests/data/lookalikes.json` (447 copies, each found with the expected main
+reason except the five marked `known`). `tests/parity.json` holds about 4,400 answers
 recorded from the Rust crate (both corpora, its unit tests, the profiles of
-the targa-profile corpora, hostile input); the Python package gives the same
+the targa-testdata profile corpora, hostile input); the Python package gives the same
 answer to every one.
 
 ### Limits and cost
